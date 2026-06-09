@@ -1,0 +1,1320 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="La Perle des Sables — Appartements à louer à Merzouga, Ksar Merzouga Est. Thérapie par le sable, dunes de l'Erg Chebbi. Chez Mohamed. +212 648 78 54 17"/>
+  <meta name="keywords" content="La Perle des Sables, Merzouga, appartements louer, ensablement thérapeutique, Erg Chebbi, Ksar Merzouga Est, Mohamed Merzouga"/>
+  <title>La Perle des Sables ✦ Appartements à Merzouga | Chez Mohamed</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400;1,700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Nunito+Sans:wght@300;400;600;700;800&family=Amiri:ital,wght@0,400;0,700;1,400&display=swap"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css"/>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css"/>
+  <style>
+    :root {
+      --royal:#0D1B5E; --royal-deep:#080F3A; --royal-mid:#162475;
+      --gold:#C9A84C; --gold-light:#E4C46A; --gold-pale:#F0D898;
+      --cream:#FAF7EE; --white:#ffffff; --sand:#E8D5A3;
+      --terracotta:#C0622A; --oasis:#2D6A4F;
+      --text-dark:#1a1a2e; --text-mid:#4a4a6a;
+      --font-title:'Playfair Display',serif;
+      --font-sub:'Cormorant Garamond',serif;
+      --font-body:'Nunito Sans',sans-serif;
+      --font-arabic:'Amiri',serif;
+      --transition:all 0.4s cubic-bezier(0.25,0.46,0.45,0.94);
+      --shadow-gold:0 8px 40px rgba(201,168,76,0.35);
+      --shadow-royal:0 20px 60px rgba(13,27,94,0.3);
+      --radius:18px; --radius-sm:10px;
+    }
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{font-family:var(--font-body);background:var(--cream);color:var(--text-dark);overflow-x:hidden}
+    img{max-width:100%;display:block}
+    a{text-decoration:none;color:inherit}
+    ::-webkit-scrollbar{width:5px}
+    ::-webkit-scrollbar-track{background:var(--royal-deep)}
+    ::-webkit-scrollbar-thumb{background:var(--gold);border-radius:3px}
+
+    /* TYPOGRAPHY */
+    .section-label{font-family:var(--font-body);font-size:.72rem;font-weight:800;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);display:flex;align-items:center;gap:12px;margin-bottom:14px}
+    .section-label::before,.section-label::after{content:'';display:block;width:36px;height:1px;background:var(--gold);opacity:.5}
+    .section-title{font-family:var(--font-title);font-size:clamp(2rem,4vw,3.2rem);font-weight:700;line-height:1.2;color:var(--royal-deep)}
+    .section-title.light{color:var(--cream)}
+    .section-sub{font-family:var(--font-sub);font-size:clamp(1rem,1.8vw,1.2rem);font-weight:300;font-style:italic;color:var(--text-mid);margin-top:12px}
+    .section-sub.light{color:rgba(250,247,238,.72)}
+
+    /* BUTTONS */
+    .btn{display:inline-flex;align-items:center;gap:10px;padding:14px 32px;border-radius:50px;font-family:var(--font-body);font-size:.88rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;cursor:pointer;border:none;transition:var(--transition);position:relative;overflow:hidden}
+    .btn::after{content:'';position:absolute;inset:0;background:rgba(255,255,255,.12);transform:translateX(-100%);transition:transform .4s ease}
+    .btn:hover::after{transform:translateX(0)}
+    .btn-gold{background:linear-gradient(135deg,var(--gold),var(--gold-light));color:var(--royal-deep);box-shadow:var(--shadow-gold)}
+    .btn-gold:hover{transform:translateY(-3px);box-shadow:0 16px 50px rgba(201,168,76,.55)}
+    .btn-royal{background:var(--royal);color:var(--cream)}
+    .btn-royal:hover{background:var(--royal-mid);transform:translateY(-3px)}
+    .btn-outline-cream{background:transparent;color:var(--cream);border:2px solid rgba(201,168,76,.7)}
+    .btn-outline-cream:hover{background:var(--gold);color:var(--royal-deep);border-color:var(--gold)}
+    .btn-whatsapp{background:linear-gradient(135deg,#25D366,#128C7E);color:white;box-shadow:0 8px 30px rgba(37,211,102,.4)}
+    .btn-whatsapp:hover{transform:translateY(-3px);box-shadow:0 16px 50px rgba(37,211,102,.6)}
+    .btn-sm{padding:10px 20px;font-size:.78rem;border-radius:8px}
+
+    /* ANIMATIONS */
+    .fade-up{opacity:0;transform:translateY(40px);transition:opacity .8s ease,transform .8s ease}
+    .fade-up.on{opacity:1;transform:translateY(0)}
+    .fade-left{opacity:0;transform:translateX(-40px);transition:opacity .8s ease,transform .8s ease}
+    .fade-left.on{opacity:1;transform:translateX(0)}
+    .fade-right{opacity:0;transform:translateX(40px);transition:opacity .8s ease,transform .8s ease}
+    .fade-right.on{opacity:1;transform:translateX(0)}
+
+    /* TOP BAR */
+    .top-bar{background:linear-gradient(90deg,var(--royal-deep),var(--royal),var(--royal-deep));color:var(--gold-pale);text-align:center;padding:9px 20px;font-size:.78rem;font-weight:700;letter-spacing:.08em;border-bottom:1px solid rgba(201,168,76,.2)}
+    .top-bar i{color:var(--gold);margin:0 8px}
+
+    /* NAVBAR */
+    #navbar{position:fixed;top:0;left:0;right:0;z-index:1000;padding:18px 48px;display:flex;align-items:center;justify-content:space-between;transition:var(--transition)}
+    #navbar.scrolled{background:rgba(8,15,58,.97);backdrop-filter:blur(20px);padding:12px 48px;box-shadow:0 4px 30px rgba(0,0,0,.4)}
+    .nav-logo-wrap{display:flex;align-items:center;gap:14px}
+    .logo-icon-box{width:46px;height:46px;background:linear-gradient(135deg,var(--gold),var(--gold-light));border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:1.3rem;color:var(--royal-deep);box-shadow:0 4px 16px rgba(201,168,76,.4);flex-shrink:0}
+    .nav-logo-text{display:flex;flex-direction:column;line-height:1.1}
+    .nav-logo-name{font-family:var(--font-title);font-size:1.05rem;font-weight:900;color:var(--cream);letter-spacing:.02em}
+    .nav-logo-name span{color:var(--gold)}
+    .nav-logo-sub{font-family:var(--font-sub);font-size:.65rem;letter-spacing:.2em;text-transform:uppercase;color:rgba(201,168,76,.7);font-weight:300}
+    .nav-links{display:flex;gap:28px;list-style:none}
+    .nav-links a{font-size:.78rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:rgba(250,247,238,.78);transition:color .3s;position:relative}
+    .nav-links a::after{content:'';position:absolute;bottom:-4px;left:0;right:0;height:1px;background:var(--gold);transform:scaleX(0);transition:transform .3s}
+    .nav-links a:hover{color:var(--gold)}
+    .nav-links a:hover::after{transform:scaleX(1)}
+    .nav-right{display:flex;align-items:center;gap:12px}
+    .lang-btn{padding:4px 10px;border:1px solid rgba(201,168,76,.3);border-radius:4px;font-size:.72rem;font-weight:700;color:rgba(250,247,238,.6);cursor:pointer;background:transparent;transition:var(--transition)}
+    .lang-btn.active,.lang-btn:hover{border-color:var(--gold);color:var(--gold)}
+    .nav-toggle{display:none;background:none;border:none;color:var(--cream);font-size:1.5rem;cursor:pointer}
+    .mobile-overlay{display:none;position:fixed;inset:0;background:var(--royal-deep);z-index:999;flex-direction:column;align-items:center;justify-content:center;gap:28px}
+    .mobile-overlay.open{display:flex}
+    .mobile-overlay a{font-family:var(--font-title);font-size:1.8rem;color:var(--cream);transition:color .3s}
+    .mobile-overlay a:hover{color:var(--gold)}
+    .mobile-close{position:absolute;top:20px;right:24px;background:none;border:none;color:var(--cream);font-size:2rem;cursor:pointer}
+    .live-viewers{position:fixed;top:90px;right:20px;z-index:500;background:rgba(8,15,58,.9);border:1px solid rgba(201,168,76,.25);backdrop-filter:blur(12px);border-radius:50px;padding:7px 16px;display:flex;align-items:center;gap:8px;font-size:.74rem;font-weight:700;color:var(--cream)}
+    .live-dot{width:8px;height:8px;background:#ff4b4b;border-radius:50%;animation:blink 1.4s infinite}
+    @keyframes blink{0%,100%{opacity:1}50%{opacity:.3}}
+
+    /* HERO */
+    #hero{position:relative;height:100vh;min-height:680px;display:flex;align-items:center;justify-content:center;overflow:hidden}
+    .hero-bg{position:absolute;inset:0;z-index:0;background:linear-gradient(180deg,rgba(8,15,58,.65) 0%,rgba(8,15,58,.25) 40%,rgba(8,15,58,.75) 100%),url('https://images.unsplash.com/photo-1509316785289-025f5b846b35?w=1920&q=90') center/cover no-repeat;transform:scale(1.04);transition:transform 8s ease}
+    #hero.loaded .hero-bg{transform:scale(1)}
+    .hero-bg::after{content:'';position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E");pointer-events:none}
+    #sandCanvas{position:absolute;inset:0;pointer-events:none;z-index:1}
+    .hero-content{position:relative;z-index:2;text-align:center;padding:0 24px;max-width:900px}
+    .hero-eyebrow{display:inline-flex;align-items:center;gap:10px;background:rgba(201,168,76,.12);border:1px solid rgba(201,168,76,.35);backdrop-filter:blur(10px);padding:8px 22px;border-radius:50px;font-size:.72rem;font-weight:800;letter-spacing:.25em;text-transform:uppercase;color:var(--gold-pale);margin-bottom:28px}
+    .hero-eyebrow i{color:var(--gold);font-size:.7rem}
+    .hero-logo{margin-bottom:28px}
+    .hero-logo-emblem{width:90px;height:90px;background:linear-gradient(135deg,var(--gold),var(--gold-light));border-radius:22px;display:flex;align-items:center;justify-content:center;font-size:2.4rem;color:var(--royal-deep);box-shadow:0 10px 40px rgba(201,168,76,.45);margin:0 auto 16px;border:2px solid rgba(255,255,255,.15)}
+    .hero-logo-name{font-family:var(--font-title);font-size:clamp(2rem,5vw,3.8rem);font-weight:900;color:var(--cream);line-height:1;text-shadow:0 4px 30px rgba(0,0,0,.5)}
+    .hero-logo-name .gold{color:var(--gold)}
+    .hero-logo-subtitle{font-family:var(--font-sub);font-size:clamp(.75rem,1.5vw,.95rem);font-weight:300;letter-spacing:.4em;color:var(--gold);text-transform:uppercase;margin-top:6px}
+    .hero-arabic{font-family:var(--font-arabic);font-size:1.4rem;color:rgba(201,168,76,.7);margin-top:4px}
+    .hero-tagline{font-family:var(--font-title);font-size:clamp(1.4rem,3vw,2.4rem);font-style:italic;font-weight:600;color:var(--cream);line-height:1.4;text-shadow:0 2px 20px rgba(0,0,0,.4);margin-bottom:14px}
+    .hero-sub{font-family:var(--font-sub);font-size:clamp(.95rem,1.8vw,1.1rem);color:rgba(250,247,238,.78);line-height:1.7;margin-bottom:40px}
+    .hero-ctas{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-bottom:44px}
+    .hero-trust{display:flex;gap:20px;justify-content:center;flex-wrap:wrap;margin-bottom:48px}
+    .trust-pill{display:flex;align-items:center;gap:8px;background:rgba(8,15,58,.5);backdrop-filter:blur(8px);border:1px solid rgba(201,168,76,.25);padding:8px 16px;border-radius:50px;font-size:.78rem;font-weight:700;color:var(--cream)}
+    .trust-pill i{color:var(--gold);font-size:.75rem}
+    .hero-search{background:rgba(8,15,58,.6);backdrop-filter:blur(20px);border:1px solid rgba(201,168,76,.25);border-radius:16px;padding:20px 28px;display:flex;gap:12px;align-items:flex-end;flex-wrap:wrap;justify-content:center;max-width:680px;margin:0 auto}
+    .sf{display:flex;flex-direction:column;gap:4px;flex:1;min-width:120px}
+    .sf label{font-size:.65rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);display:flex;align-items:center;gap:5px}
+    .sf input,.sf select{background:transparent;border:none;border-bottom:1px solid rgba(201,168,76,.35);color:var(--cream);font-family:var(--font-body);font-size:.88rem;font-weight:600;padding:6px 0;outline:none}
+    .sf input::placeholder{color:rgba(250,247,238,.45)}
+    .sf select option{background:var(--royal-deep)}
+    .sf-div{width:1px;height:36px;background:rgba(201,168,76,.2)}
+    .scroll-hint{position:absolute;bottom:28px;left:50%;transform:translateX(-50%);z-index:2;display:flex;flex-direction:column;align-items:center;gap:6px}
+    .scroll-line{width:1px;height:48px;background:linear-gradient(180deg,transparent,var(--gold));animation:sline 2s ease infinite}
+    @keyframes sline{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}100%{transform:scaleY(1);transform-origin:bottom;opacity:0}}
+    .scroll-text{font-size:.6rem;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);opacity:.7}
+
+    /* GALLERY HERO */
+    #gallery-hero{padding:0;background:var(--royal-deep)}
+    .gallery-hero-grid{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:300px 300px;gap:4px}
+    .ghi{overflow:hidden;position:relative;cursor:pointer}
+    .ghi:first-child{grid-row:span 2}
+    .ghi img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+    .ghi:hover img{transform:scale(1.07)}
+    .ghi-overlay{position:absolute;inset:0;background:linear-gradient(180deg,transparent 50%,rgba(8,15,58,.7));opacity:0;transition:opacity .4s;display:flex;align-items:flex-end;padding:16px}
+    .ghi:hover .ghi-overlay{opacity:1}
+    .ghi-label{font-family:var(--font-sub);font-size:.9rem;color:var(--cream);font-style:italic;display:flex;align-items:center;gap:6px}
+    .ghi-label i{color:var(--gold);font-size:.75rem}
+    .ghi-more-btn{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(8,15,58,.5);font-family:var(--font-title);font-size:1.1rem;color:var(--cream);flex-direction:column;gap:8px;cursor:pointer;transition:background .3s}
+    .ghi-more-btn i{font-size:2rem;color:var(--gold)}
+    .ghi-more-btn:hover{background:rgba(8,15,58,.7)}
+
+    /* ABOUT */
+    #about{padding:110px 40px;background:var(--cream)}
+    .about-inner{max-width:1200px;margin:0 auto}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+    .about-img-stack{position:relative;height:560px}
+    .about-img-main{position:absolute;inset:0;border-radius:24px;overflow:hidden;box-shadow:var(--shadow-royal)}
+    .about-img-main img{width:100%;height:100%;object-fit:cover}
+    .about-img-float{position:absolute;bottom:-24px;right:-24px;width:200px;height:200px;border-radius:20px;overflow:hidden;border:4px solid var(--cream);box-shadow:0 12px 40px rgba(0,0,0,.2)}
+    .about-img-float img{width:100%;height:100%;object-fit:cover}
+    .about-badge-float{position:absolute;top:28px;left:-20px;background:var(--royal);border:2px solid var(--gold);border-radius:16px;padding:16px 20px;text-align:center;box-shadow:var(--shadow-royal)}
+    .about-badge-float .num{font-family:var(--font-title);font-size:1.8rem;font-weight:900;color:var(--gold)}
+    .about-badge-float .lbl{font-size:.72rem;font-weight:700;color:rgba(250,247,238,.7);text-transform:uppercase;letter-spacing:.1em;line-height:1.3}
+    .about-highlights{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:36px 0}
+    .highlight-card{background:var(--white);border-radius:14px;padding:20px;border-left:3px solid var(--gold);box-shadow:0 4px 20px rgba(13,27,94,.06);transition:var(--transition)}
+    .highlight-card:hover{transform:translateY(-4px);box-shadow:0 10px 30px rgba(201,168,76,.15)}
+    .hc-icon{width:40px;height:40px;background:linear-gradient(135deg,rgba(201,168,76,.12),rgba(201,168,76,.2));border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:1.1rem;color:var(--gold);margin-bottom:10px}
+    .hc-num{font-family:var(--font-title);font-size:1.6rem;font-weight:900;color:var(--royal-deep);line-height:1}
+    .hc-label{font-size:.78rem;font-weight:700;color:var(--text-mid);margin-top:3px}
+    .about-contact-row{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding:20px;background:var(--royal);border-radius:14px;margin-top:28px}
+    .contact-host{display:flex;align-items:center;gap:12px;flex:1}
+    .host-avatar{width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,var(--gold),var(--gold-light));display:flex;align-items:center;justify-content:center;font-size:1.3rem;color:var(--royal-deep);flex-shrink:0}
+    .host-name{font-weight:800;color:var(--cream);font-size:.95rem}
+    .host-sub{font-size:.75rem;color:rgba(201,168,76,.7)}
+
+    /* THERAPIE */
+    #therapie{padding:110px 40px;background:var(--royal-deep);position:relative;overflow:hidden}
+    #therapie::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 80% 50% at 50% 0%,rgba(201,168,76,.08) 0%,transparent 60%)}
+    #starCanvas{position:absolute;inset:0;pointer-events:none}
+    .therapie-inner{max-width:1200px;margin:0 auto;position:relative;z-index:1}
+    .therapie-header{text-align:center;margin-bottom:72px}
+    .therapie-header .section-label{justify-content:center}
+    .therapie-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;margin-bottom:72px}
+    .therapie-img{border-radius:24px;overflow:hidden;height:480px;position:relative;box-shadow:0 20px 60px rgba(0,0,0,.4)}
+    .therapie-img img{width:100%;height:100%;object-fit:cover}
+    .therapie-img-badge{position:absolute;bottom:20px;left:20px;right:20px;background:rgba(8,15,58,.85);backdrop-filter:blur(12px);border:1px solid rgba(201,168,76,.3);border-radius:14px;padding:16px 20px;display:flex;align-items:center;gap:14px}
+    .therapie-img-badge i{font-size:1.8rem;color:var(--gold);flex-shrink:0}
+    .therapie-img-badge-text{font-size:.85rem;color:var(--cream);line-height:1.5}
+    .therapie-img-badge-text strong{color:var(--gold)}
+    .therapie-intro{font-family:var(--font-sub);font-size:1.1rem;font-style:italic;color:rgba(250,247,238,.72);line-height:1.8;margin-bottom:32px}
+    .steps-list{display:flex;flex-direction:column;gap:20px;margin-bottom:32px}
+    .step-row{display:flex;align-items:flex-start;gap:16px;background:rgba(255,255,255,.03);border:1px solid rgba(201,168,76,.12);border-radius:var(--radius-sm);padding:18px 20px;transition:var(--transition)}
+    .step-row:hover{background:rgba(201,168,76,.07);border-color:rgba(201,168,76,.3);transform:translateX(6px)}
+    .step-num{width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,var(--gold),var(--gold-light));display:flex;align-items:center;justify-content:center;font-weight:900;font-size:.85rem;color:var(--royal-deep);flex-shrink:0}
+    .step-ttl{font-weight:800;color:var(--cream);font-size:.95rem;margin-bottom:4px}
+    .step-txt{font-size:.84rem;color:rgba(250,247,238,.58);line-height:1.6}
+    .benefits-row{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+    .ben-chip{display:flex;align-items:center;gap:10px;background:rgba(201,168,76,.07);border:1px solid rgba(201,168,76,.15);border-radius:8px;padding:12px 14px;font-size:.82rem;font-weight:700;color:var(--cream);transition:var(--transition)}
+    .ben-chip:hover{background:rgba(201,168,76,.14);border-color:var(--gold)}
+    .ben-chip i{color:var(--gold);font-size:.9rem;flex-shrink:0}
+    .therapie-quote{margin-top:56px;background:rgba(201,168,76,.07);border:1px solid rgba(201,168,76,.2);border-left:4px solid var(--gold);border-radius:var(--radius);padding:32px 40px;display:flex;gap:20px;align-items:flex-start}
+    .therapie-quote i{font-size:2.5rem;color:var(--gold);opacity:.4;flex-shrink:0}
+    .tq-text{font-family:var(--font-title);font-size:1.1rem;font-style:italic;color:var(--cream);line-height:1.7;margin-bottom:10px}
+    .tq-author{font-size:.82rem;font-weight:700;color:var(--gold)}
+    .med-note{text-align:center;margin-top:20px;font-size:.74rem;color:rgba(250,247,238,.35);display:flex;align-items:center;justify-content:center;gap:6px}
+    .med-note i{color:var(--oasis)}
+
+    /* POETIC */
+    #poetic{padding:110px 40px;background:linear-gradient(180deg,var(--royal-deep) 0%,#0a1240 50%,var(--royal-deep) 100%);text-align:center;position:relative;overflow:hidden}
+    #poeticCanvas{position:absolute;inset:0;pointer-events:none}
+    .poetic-inner{max-width:760px;margin:0 auto;position:relative;z-index:1}
+    .poetic-ornament{display:block;font-size:1.5rem;letter-spacing:1.2em;color:var(--gold);margin-bottom:36px}
+    .poetic-text{font-family:var(--font-title);font-size:clamp(1.1rem,2.2vw,1.55rem);font-style:italic;color:var(--cream);line-height:2}
+    .poetic-text span{color:var(--gold)}
+
+    /* APPARTEMENTS */
+    #appartements{padding:110px 40px;background:var(--cream)}
+    .appart-inner{max-width:1300px;margin:0 auto}
+    .appart-header{text-align:center;margin-bottom:64px}
+    .appart-swiper{padding-bottom:56px!important}
+    .apt-card{background:var(--white);border-radius:22px;overflow:hidden;box-shadow:0 6px 28px rgba(13,27,94,.1);transition:var(--transition)}
+    .apt-card:hover{transform:translateY(-8px);box-shadow:var(--shadow-royal)}
+    .apt-img{position:relative;height:260px;overflow:hidden}
+    .apt-img img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+    .apt-card:hover .apt-img img{transform:scale(1.06)}
+    .apt-badge{position:absolute;top:14px;left:14px;background:linear-gradient(135deg,var(--royal),var(--royal-mid));color:var(--gold-pale);padding:5px 14px;border-radius:50px;font-size:.7rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;border:1px solid rgba(201,168,76,.3)}
+    .apt-cap{position:absolute;top:14px;right:14px;background:rgba(8,15,58,.85);color:var(--cream);padding:5px 12px;border-radius:50px;font-size:.72rem;font-weight:700;display:flex;align-items:center;gap:5px}
+    .apt-cap i{color:var(--gold);font-size:.65rem}
+    .apt-body{padding:26px}
+    .apt-name{font-family:var(--font-title);font-size:1.3rem;font-weight:700;color:var(--royal-deep);margin-bottom:7px}
+    .apt-desc{font-size:.85rem;color:var(--text-mid);line-height:1.65;margin-bottom:18px}
+    .apt-amenities{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:20px}
+    .amen-tag{display:flex;align-items:center;gap:5px;background:rgba(13,27,94,.06);border:1px solid rgba(13,27,94,.1);padding:5px 10px;border-radius:6px;font-size:.72rem;font-weight:700;color:var(--royal-deep)}
+    .amen-tag i{color:var(--gold);font-size:.65rem}
+    .apt-footer{display:flex;align-items:center;justify-content:space-between;padding-top:18px;border-top:1px solid rgba(13,27,94,.07);flex-wrap:wrap;gap:10px}
+    .apt-price .from{font-size:.68rem;text-transform:uppercase;letter-spacing:.1em;color:var(--text-mid);font-weight:700}
+    .apt-price .amount{font-family:var(--font-title);font-size:1.55rem;font-weight:900;color:var(--gold);line-height:1}
+    .apt-price .unit{font-size:.74rem;color:var(--text-mid)}
+
+    /* PACKS */
+    #packs{padding:110px 40px;background:var(--royal);position:relative;overflow:hidden}
+    #packs::before{content:'';position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23C9A84C' fill-opacity='0.04'%3E%3Cpolygon points='40 0 80 40 40 80 0 40'/%3E%3C/g%3E%3C/svg%3E")}
+    .packs-inner{max-width:1300px;margin:0 auto;position:relative;z-index:1}
+    .packs-header{text-align:center;margin-bottom:64px}
+    .packs-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+    .pack-card{background:rgba(255,255,255,.04);border:1px solid rgba(201,168,76,.18);border-radius:20px;overflow:hidden;transition:var(--transition);position:relative}
+    .pack-card:hover{background:rgba(201,168,76,.06);border-color:var(--gold);transform:translateY(-8px);box-shadow:0 20px 60px rgba(0,0,0,.3)}
+    .pack-card.featured{border-color:var(--gold);background:rgba(201,168,76,.07)}
+    .pack-featured-badge{position:absolute;top:0;left:50%;transform:translateX(-50%);background:linear-gradient(135deg,var(--gold),var(--gold-light));color:var(--royal-deep);padding:4px 20px;border-radius:0 0 12px 12px;font-size:.68rem;font-weight:900;letter-spacing:.15em;text-transform:uppercase}
+    .pack-img{height:180px;overflow:hidden;position:relative}
+    .pack-img img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+    .pack-card:hover .pack-img img{transform:scale(1.06)}
+    .pack-img-overlay{position:absolute;inset:0;background:linear-gradient(180deg,transparent 30%,rgba(8,15,58,.7))}
+    .pack-body{padding:24px}
+    .pack-icon{width:52px;height:52px;background:rgba(201,168,76,.12);border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:1.4rem;color:var(--gold);margin-bottom:14px}
+    .pack-name{font-family:var(--font-title);font-size:1.2rem;font-weight:700;color:var(--cream);margin-bottom:5px}
+    .pack-dur{font-size:.74rem;color:var(--gold);font-weight:700;letter-spacing:.1em;margin-bottom:14px;display:flex;align-items:center;gap:6px}
+    .pack-includes{list-style:none;margin-bottom:20px;display:flex;flex-direction:column;gap:7px}
+    .pack-includes li{display:flex;align-items:flex-start;gap:8px;font-size:.82rem;color:rgba(250,247,238,.72);line-height:1.4}
+    .pack-includes li i{color:var(--gold);font-size:.65rem;margin-top:4px;flex-shrink:0}
+    .pack-footer{padding:16px 24px;border-top:1px solid rgba(201,168,76,.12);display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px}
+    .pack-price .from{font-size:.68rem;color:rgba(250,247,238,.45);font-weight:700;text-transform:uppercase}
+    .pack-price .amount{font-family:var(--font-title);font-size:1.6rem;font-weight:900;color:var(--gold);line-height:1}
+    .pack-price .unit{font-size:.72rem;color:rgba(250,247,238,.45)}
+
+    /* ACTIVITES */
+    #activites{padding:110px 40px;background:var(--cream)}
+    .act-inner{max-width:1300px;margin:0 auto}
+    .act-header{text-align:center;margin-bottom:64px}
+    .act-grid{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:220px;gap:14px}
+    .act-item{border-radius:16px;overflow:hidden;position:relative;cursor:pointer}
+    .act-item:nth-child(1),.act-item:nth-child(6){grid-column:span 2;grid-row:span 2}
+    .act-item img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+    .act-item:hover img{transform:scale(1.08)}
+    .act-over{position:absolute;inset:0;background:linear-gradient(180deg,transparent 30%,rgba(8,15,58,.88));display:flex;flex-direction:column;justify-content:flex-end;padding:20px;transition:var(--transition)}
+    .act-item:hover .act-over{background:linear-gradient(180deg,rgba(201,168,76,.15) 0%,rgba(8,15,58,.92))}
+    .act-ico{width:40px;height:40px;background:var(--gold);border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:1rem;color:var(--royal-deep);margin-bottom:8px;transform:translateY(10px);opacity:0;transition:var(--transition)}
+    .act-item:hover .act-ico{transform:translateY(0);opacity:1}
+    .act-name{font-family:var(--font-title);font-size:1rem;font-weight:700;color:var(--cream);margin-bottom:3px}
+    .act-desc{font-size:.78rem;color:rgba(250,247,238,.65)}
+
+    /* TEMOIGNAGES */
+    #temoignages{padding:110px 40px;background:var(--royal-deep)}
+    .temo-inner{max-width:1200px;margin:0 auto}
+    .temo-header{text-align:center;margin-bottom:24px}
+    .rating-bar{display:flex;align-items:center;justify-content:center;gap:16px;margin-bottom:56px}
+    .rating-stars{color:var(--gold);font-size:1.3rem}
+    .rating-score{font-family:var(--font-title);font-size:1.4rem;font-weight:700;color:var(--cream)}
+    .rating-count{font-size:.8rem;color:rgba(250,247,238,.45)}
+    .temo-swiper{padding-bottom:56px!important}
+    .temo-card{background:rgba(255,255,255,.04);border:1px solid rgba(201,168,76,.12);border-radius:18px;padding:30px}
+    .temo-head{display:flex;align-items:center;gap:14px;margin-bottom:16px}
+    .temo-avatar{width:50px;height:50px;border-radius:50%;object-fit:cover;border:2px solid var(--gold)}
+    .temo-name{font-family:var(--font-title);font-size:.95rem;font-weight:700;color:var(--cream)}
+    .temo-origin{font-size:.74rem;color:rgba(250,247,238,.45);display:flex;align-items:center;gap:4px;margin-top:2px}
+    .temo-origin i{color:var(--gold);font-size:.65rem}
+    .temo-stars{color:var(--gold);font-size:.8rem}
+    .temo-type{margin-left:auto;font-size:.7rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);background:rgba(201,168,76,.1);padding:3px 10px;border-radius:50px}
+    .temo-body{font-family:var(--font-sub);font-size:.95rem;font-style:italic;color:rgba(250,247,238,.78);line-height:1.75}
+    .temo-date{font-size:.72rem;color:rgba(250,247,238,.3);margin-top:14px;display:flex;align-items:center;gap:5px}
+
+    /* GALERIE */
+    #galerie{padding:110px 40px;background:var(--cream)}
+    .gal-inner{max-width:1300px;margin:0 auto}
+    .gal-header{text-align:center;margin-bottom:44px}
+    .gal-filters{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-bottom:36px}
+    .gal-fbtn{padding:8px 20px;border-radius:50px;border:1px solid rgba(13,27,94,.18);background:transparent;font-size:.8rem;font-weight:700;color:var(--text-mid);cursor:pointer;transition:var(--transition);font-family:var(--font-body)}
+    .gal-fbtn.active,.gal-fbtn:hover{background:var(--royal);color:var(--gold);border-color:var(--royal)}
+    .gal-grid{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:210px;gap:10px}
+    .gal-item{border-radius:12px;overflow:hidden;position:relative;cursor:pointer;transition:opacity .3s}
+    .gal-item:nth-child(5n+1){grid-column:span 2}
+    .gal-item:nth-child(7n+3){grid-row:span 2}
+    .gal-item img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+    .gal-item:hover img{transform:scale(1.06)}
+    .gal-over{position:absolute;inset:0;background:rgba(13,27,94,.55);opacity:0;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:8px;transition:opacity .3s}
+    .gal-item:hover .gal-over{opacity:1}
+    .gal-over i{font-size:1.5rem;color:var(--cream)}
+    .gal-over span{font-family:var(--font-sub);font-size:.88rem;color:var(--cream);text-align:center;padding:0 12px}
+
+    /* FAQ */
+    #faq{padding:110px 40px;background:var(--royal-deep)}
+    .faq-inner{max-width:1200px;margin:0 auto}
+    .faq-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+    .acc-item{border-bottom:1px solid rgba(201,168,76,.12)}
+    .acc-trigger{width:100%;background:none;border:none;padding:18px 0;display:flex;align-items:center;justify-content:space-between;gap:14px;cursor:pointer;text-align:left}
+    .acc-q{font-family:var(--font-sub);font-size:.98rem;font-weight:600;color:var(--cream);flex:1;line-height:1.4;transition:color .3s}
+    .acc-trigger:hover .acc-q{color:var(--gold)}
+    .acc-icon{width:30px;height:30px;border-radius:50%;border:1px solid rgba(201,168,76,.25);display:flex;align-items:center;justify-content:center;color:var(--gold);font-size:.72rem;transition:var(--transition);flex-shrink:0}
+    .acc-item.open .acc-icon{background:var(--gold);color:var(--royal-deep);transform:rotate(45deg)}
+    .acc-body{max-height:0;overflow:hidden;transition:max-height .4s ease}
+    .acc-item.open .acc-body{max-height:280px}
+    .acc-content{padding-bottom:18px;font-size:.87rem;color:rgba(250,247,238,.58);line-height:1.75}
+    .fci{display:flex;flex-direction:column;gap:14px;margin-bottom:28px}
+    .fci-item{display:flex;align-items:flex-start;gap:14px;background:rgba(255,255,255,.03);border:1px solid rgba(201,168,76,.12);border-radius:12px;padding:16px 20px}
+    .fci-icon{width:42px;height:42px;border-radius:11px;background:rgba(201,168,76,.1);display:flex;align-items:center;justify-content:center;color:var(--gold);font-size:1rem;flex-shrink:0}
+    .fci-label{font-size:.68rem;font-weight:800;letter-spacing:.15em;text-transform:uppercase;color:var(--gold);margin-bottom:3px}
+    .fci-val{font-size:.9rem;font-weight:700;color:var(--cream)}
+    .fci-sub{font-size:.76rem;color:rgba(250,247,238,.45);margin-top:1px}
+    .arabic-welcome{background:rgba(201,168,76,.06);border:1px solid rgba(201,168,76,.15);border-radius:14px;padding:20px 24px;text-align:center;margin-bottom:20px}
+    .arabic-welcome p{font-family:var(--font-arabic);font-size:1.4rem;color:var(--gold);line-height:2}
+    .arabic-welcome span{font-family:var(--font-sub);font-size:.85rem;color:rgba(250,247,238,.5);font-style:italic}
+
+    /* RESERVATION */
+    #reservation{padding:110px 40px;background:linear-gradient(135deg,var(--royal) 0%,var(--royal-mid) 50%,var(--royal) 100%);position:relative;overflow:hidden}
+    #reservation::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 70% 50% at 50% 0%,rgba(201,168,76,.1) 0%,transparent 60%)}
+    .res-inner{max-width:860px;margin:0 auto;position:relative;z-index:1}
+    .res-header{text-align:center;margin-bottom:48px}
+    .res-notice{background:rgba(201,168,76,.1);border:1px solid rgba(201,168,76,.25);border-radius:14px;padding:20px 28px;margin-bottom:36px;display:flex;align-items:flex-start;gap:14px}
+    .res-notice i{font-size:1.4rem;color:var(--gold);flex-shrink:0;margin-top:2px}
+    .res-notice-text{font-size:.88rem;color:rgba(250,247,238,.78);line-height:1.7}
+    .res-notice-text strong{color:var(--gold);display:block;margin-bottom:4px;font-size:.95rem}
+    .res-form-card{background:rgba(255,255,255,.04);border:1px solid rgba(201,168,76,.2);border-radius:22px;padding:44px}
+    .fgrid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+    .fg{display:flex;flex-direction:column;gap:8px}
+    .fg.full{grid-column:span 2}
+    .flabel{font-size:.72rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);display:flex;align-items:center;gap:5px}
+    .flabel i{font-size:.68rem}
+    .finput{background:rgba(255,255,255,.06);border:1px solid rgba(201,168,76,.18);border-radius:10px;padding:12px 16px;font-family:var(--font-body);font-size:.88rem;color:var(--cream);outline:none;transition:border-color .3s;width:100%}
+    .finput:focus{border-color:var(--gold)}
+    .finput::placeholder{color:rgba(250,247,238,.3)}
+    .finput option{background:var(--royal-deep)}
+    .act-checks{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+    .act-check{display:flex;align-items:center;gap:10px;background:rgba(255,255,255,.03);border:1px solid rgba(201,168,76,.12);border-radius:8px;padding:10px 14px;cursor:pointer;transition:var(--transition)}
+    .act-check:hover{border-color:var(--gold);background:rgba(201,168,76,.07)}
+    .act-check input{accent-color:var(--gold);width:15px;height:15px;cursor:pointer;flex-shrink:0}
+    .act-check-lbl{flex:1;font-size:.82rem;color:var(--cream);font-weight:600;cursor:pointer;display:flex;align-items:center;gap:7px}
+    .act-check-lbl i{color:var(--gold);font-size:.75rem}
+    .act-check-price{font-size:.74rem;color:var(--gold);font-weight:800}
+    .price-box{background:rgba(201,168,76,.07);border:1px solid rgba(201,168,76,.2);border-radius:12px;padding:22px;margin-top:24px}
+    .price-box-title{font-family:var(--font-title);font-size:.95rem;color:var(--cream);margin-bottom:14px;display:flex;align-items:center;gap:8px}
+    .price-box-title i{color:var(--gold)}
+    .pline{display:flex;justify-content:space-between;padding:5px 0;font-size:.84rem;color:rgba(250,247,238,.6)}
+    .pline.total{border-top:1px solid rgba(201,168,76,.25);padding-top:12px;margin-top:6px;font-weight:800;color:var(--cream);font-size:.95rem}
+    .pline .amt{font-weight:700;color:var(--gold)}
+    .pline.total .amt{font-family:var(--font-title);font-size:1.4rem;color:var(--gold-light)}
+    .wa-submit-section{margin-top:28px;text-align:center}
+    .wa-note{margin-top:14px;font-size:.78rem;color:rgba(250,247,238,.45);display:flex;align-items:center;justify-content:center;gap:6px}
+    .trust-row{display:flex;align-items:center;justify-content:center;gap:20px;flex-wrap:wrap;margin-top:20px;padding-top:20px;border-top:1px solid rgba(201,168,76,.12)}
+    .trust-row-item{display:flex;align-items:center;gap:6px;font-size:.76rem;color:rgba(250,247,238,.5);font-weight:600}
+    .trust-row-item i{color:var(--oasis)}
+
+    /* FOOTER */
+    footer{background:var(--royal-deep);padding:72px 40px 36px;border-top:1px solid rgba(201,168,76,.1)}
+    .footer-inner{max-width:1200px;margin:0 auto}
+    .footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1.5fr;gap:44px;margin-bottom:56px}
+    .footer-logo-box{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+    .footer-logo-icon{width:44px;height:44px;background:linear-gradient(135deg,var(--gold),var(--gold-light));border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:1.2rem;color:var(--royal-deep)}
+    .footer-logo-name{font-family:var(--font-title);font-size:1.2rem;font-weight:900;color:var(--cream)}
+    .footer-logo-name span{color:var(--gold)}
+    .footer-tagline{font-family:var(--font-sub);font-size:.9rem;font-style:italic;color:rgba(250,247,238,.45);line-height:1.65;margin-bottom:22px}
+    .footer-socials{display:flex;gap:10px}
+    .footer-social-btn{width:38px;height:38px;border-radius:10px;background:rgba(255,255,255,.04);border:1px solid rgba(201,168,76,.18);display:flex;align-items:center;justify-content:center;color:rgba(250,247,238,.55);font-size:.9rem;transition:var(--transition)}
+    .footer-social-btn:hover{background:var(--gold);color:var(--royal-deep);border-color:var(--gold)}
+    .f-col-title{font-family:var(--font-title);font-size:.95rem;font-weight:700;color:var(--cream);margin-bottom:18px;padding-bottom:10px;border-bottom:1px solid rgba(201,168,76,.18)}
+    .f-links{list-style:none;display:flex;flex-direction:column;gap:9px}
+    .f-links a{font-size:.84rem;color:rgba(250,247,238,.48);transition:color .3s;display:flex;align-items:center;gap:7px}
+    .f-links a i{font-size:.45rem;color:var(--gold)}
+    .f-links a:hover{color:var(--gold)}
+    .f-contact-item{display:flex;align-items:flex-start;gap:10px;margin-bottom:12px}
+    .f-contact-item i{color:var(--gold);font-size:.85rem;margin-top:3px;flex-shrink:0}
+    .f-contact-item span{font-size:.82rem;color:rgba(250,247,238,.48);line-height:1.5}
+    .f-contact-item a{color:rgba(250,247,238,.48);transition:color .3s}
+    .f-contact-item a:hover{color:var(--gold)}
+    .footer-closing{border-top:1px solid rgba(201,168,76,.08);padding-top:40px;text-align:center}
+    .footer-closing-quote{font-family:var(--font-title);font-size:clamp(.95rem,1.8vw,1.2rem);font-style:italic;color:rgba(250,247,238,.5);line-height:1.8;max-width:640px;margin:0 auto 24px}
+    .footer-closing-quote span{color:var(--gold)}
+    .footer-bottom{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:14px;padding-top:20px;border-top:1px solid rgba(201,168,76,.06)}
+    .copyright{font-size:.76rem;color:rgba(250,247,238,.25)}
+    .footer-legal{display:flex;gap:18px}
+    .footer-legal a{font-size:.74rem;color:rgba(250,247,238,.25);transition:color .3s}
+    .footer-legal a:hover{color:var(--gold)}
+
+    /* WHATSAPP */
+    .wa-float{position:fixed;bottom:28px;right:28px;z-index:999;display:flex;align-items:center;gap:12px}
+    .wa-bubble{background:var(--white);border-radius:12px;padding:10px 16px;font-size:.8rem;font-weight:700;color:var(--text-dark);box-shadow:0 4px 20px rgba(0,0,0,.15);display:none;align-items:center;gap:8px;max-width:220px;line-height:1.4}
+    .wa-float:hover .wa-bubble{display:flex}
+    .wa-btn{width:58px;height:58px;background:linear-gradient(135deg,#25D366,#128C7E);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.5rem;color:white;box-shadow:0 6px 24px rgba(37,211,102,.45);transition:var(--transition);animation:waPulse 3s ease infinite}
+    .wa-btn:hover{transform:scale(1.1);box-shadow:0 12px 40px rgba(37,211,102,.65)}
+    @keyframes waPulse{0%,100%{box-shadow:0 6px 24px rgba(37,211,102,.45)}50%{box-shadow:0 6px 40px rgba(37,211,102,.75)}}
+
+    /* SWIPER */
+    .swiper-pagination-bullet{background:rgba(250,247,238,.35)}
+    .swiper-pagination-bullet-active{background:var(--gold)}
+    .swiper-button-next,.swiper-button-prev{color:var(--gold)!important;background:rgba(8,15,58,.85);width:42px!important;height:42px!important;border-radius:50%;border:1px solid rgba(201,168,76,.3)}
+    .swiper-button-next::after,.swiper-button-prev::after{font-size:13px!important}
+
+    /* RESPONSIVE */
+    @media(max-width:1100px){
+      .footer-grid{grid-template-columns:1fr 1fr}
+      .packs-grid{grid-template-columns:1fr 1fr}
+      .act-grid{grid-template-columns:repeat(2,1fr)}
+      .act-item:nth-child(1),.act-item:nth-child(6){grid-column:span 2}
+      .therapie-grid{grid-template-columns:1fr}
+      .therapie-img{height:320px}
+      .benefits-row{grid-template-columns:repeat(2,1fr)}
+    }
+    @media(max-width:768px){
+      #navbar{padding:14px 20px}
+      #navbar.scrolled{padding:10px 20px}
+      .nav-links,.nav-right{display:none}
+      .nav-toggle{display:block}
+      #about,#therapie,#appartements,#packs,#activites,#temoignages,#galerie,#faq,#reservation,#poetic{padding:72px 20px}
+      .about-grid{grid-template-columns:1fr}
+      .about-img-stack{height:280px;margin-bottom:20px}
+      .about-img-float{width:120px;height:120px;right:-10px;bottom:-10px}
+      .packs-grid{grid-template-columns:1fr}
+      .act-grid{grid-template-columns:1fr 1fr}
+      .faq-grid{grid-template-columns:1fr}
+      .footer-grid{grid-template-columns:1fr}
+      .fgrid{grid-template-columns:1fr}
+      .fg.full{grid-column:span 1}
+      .act-checks{grid-template-columns:1fr}
+      .res-form-card{padding:24px 18px}
+      .gallery-hero-grid{grid-template-columns:1fr 1fr;grid-template-rows:200px 200px 200px}
+      .ghi:first-child{grid-column:span 2;grid-row:span 1}
+      .gal-grid{grid-template-columns:1fr 1fr}
+      .gal-item:nth-child(5n+1){grid-column:span 1}
+      .live-viewers{display:none}
+      .therapie-quote{flex-direction:column;padding:24px}
+      .about-badge-float{left:-10px}
+    }
+    @media(max-width:480px){
+      .act-grid{grid-template-columns:1fr}
+      .act-item:nth-child(1),.act-item:nth-child(6){grid-column:span 1}
+      .hero-ctas{flex-direction:column;align-items:center}
+      .benefits-row{grid-template-columns:1fr 1fr}
+    }
+  </style>
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="top-bar">
+  <i class="fa-solid fa-fire"></i>
+  Juillet &amp; Août : places limitées — Réservez via WhatsApp dès maintenant
+  <i class="fa-solid fa-shield-halved"></i>
+  Annulation gratuite 72h avant
+  <i class="fa-solid fa-fire"></i>
+</div>
+
+<!-- LIVE -->
+<div class="live-viewers">
+  <div class="live-dot"></div>
+  <span id="liveNum">4</span> personnes consultent
+</div>
+
+<!-- NAVBAR -->
+<nav id="navbar">
+  <div class="nav-logo-wrap">
+    <div class="logo-icon-box"><i class="fa-solid fa-gem"></i></div>
+    <div class="nav-logo-text">
+      <div class="nav-logo-name">La <span>Perle</span> des Sables</div>
+      <div class="nav-logo-sub">Merzouga · Erg Chebbi · Maroc</div>
+    </div>
+  </div>
+  <ul class="nav-links">
+    <li><a href="#about">Résidence</a></li>
+    <li><a href="#therapie">Thérapie</a></li>
+    <li><a href="#appartements">Appartements</a></li>
+    <li><a href="#packs">Packs</a></li>
+    <li><a href="#activites">Activités</a></li>
+    <li><a href="#galerie">Galerie</a></li>
+    <li><a href="#reservation">Réserver</a></li>
+  </ul>
+  <div class="nav-right">
+    <button class="lang-btn active">FR</button>
+    <button class="lang-btn">AR</button>
+    <button class="lang-btn">EN</button>
+    <a href="https://wa.me/212648785417?text=Bonjour%20Mohamed%2C%20je%20souhaite%20r%C3%A9server%20%C3%A0%20La%20Perle%20des%20Sables..." target="_blank" class="btn btn-whatsapp" style="padding:10px 18px;font-size:.76rem;">
+      <i class="fa-brands fa-whatsapp"></i> Réserver
+    </a>
+  </div>
+  <button class="nav-toggle" id="navToggle"><i class="fa-solid fa-bars"></i></button>
+</nav>
+
+<!-- MOBILE NAV -->
+<nav class="mobile-overlay" id="mobileNav">
+  <button class="mobile-close" id="mobileClose"><i class="fa-solid fa-xmark"></i></button>
+  <a href="#about" class="mob-lnk">Résidence</a>
+  <a href="#therapie" class="mob-lnk">Thérapie</a>
+  <a href="#appartements" class="mob-lnk">Appartements</a>
+  <a href="#packs" class="mob-lnk">Packs</a>
+  <a href="#activites" class="mob-lnk">Activités</a>
+  <a href="#galerie" class="mob-lnk">Galerie</a>
+  <a href="#reservation" class="mob-lnk">Réserver</a>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg" id="heroBg"></div>
+  <canvas id="sandCanvas"></canvas>
+  <div class="hero-content fade-up">
+    <div class="hero-eyebrow"><i class="fa-solid fa-location-dot"></i> Ksar Merzouga Est · Province d'Errachidia · Maroc</div>
+    <div class="hero-logo">
+      <div class="hero-logo-emblem"><i class="fa-solid fa-gem"></i></div>
+      <div class="hero-logo-name">La <span class="gold">Perle</span> des Sables <span class="gold">✦</span></div>
+      <div class="hero-logo-subtitle">Résidence &amp; Évasion Désert · Chez Mohamed</div>
+      <div class="hero-arabic">لؤلؤة الرمال — مرزوكة</div>
+    </div>
+    <h1 class="hero-tagline">« Là où le Sahara guérit.<br>Là où l'âme se repose. »</h1>
+    <p class="hero-sub">Appartements familiaux privés au cœur des dunes de l'Erg Chebbi<br>Thérapie par le sable · Aventure désert · Authenticité berbère</p>
+    <div class="hero-ctas">
+      <a href="https://wa.me/212648785417?text=Bonjour%20Mohamed%2C%20je%20souhaite%20r%C3%A9server%20un%20s%C3%A9jour%20%C3%A0%20La%20Perle%20des%20Sables..." target="_blank" class="btn btn-whatsapp"><i class="fa-brands fa-whatsapp"></i> Réserver via WhatsApp</a>
+      <a href="#packs" class="btn btn-outline-cream"><i class="fa-solid fa-compass"></i> Découvrir nos packs</a>
+    </div>
+    <div class="hero-trust">
+      <div class="trust-pill"><i class="fa-solid fa-building"></i> 6 apparts privés</div>
+      <div class="trust-pill"><i class="fa-solid fa-fire"></i> Thérapie au sable</div>
+      <div class="trust-pill"><i class="fa-solid fa-star"></i> +500 familles accueillies</div>
+      <div class="trust-pill"><i class="fa-solid fa-phone"></i> +212 648 78 54 17</div>
+    </div>
+    <div class="hero-search">
+      <div class="sf">
+        <label><i class="fa-regular fa-calendar"></i> Arrivée</label>
+        <input type="text" id="arrDate" placeholder="JJ/MM/AAAA"/>
+      </div>
+      <div class="sf-div"></div>
+      <div class="sf">
+        <label><i class="fa-regular fa-calendar"></i> Départ</label>
+        <input type="text" id="depDate" placeholder="JJ/MM/AAAA"/>
+      </div>
+      <div class="sf-div"></div>
+      <div class="sf">
+        <label><i class="fa-solid fa-users"></i> Voyageurs</label>
+        <select>
+          <option>2 pers.</option><option>3 pers.</option>
+          <option>4 pers.</option><option>5 pers.</option><option>6 pers.</option>
+        </select>
+      </div>
+      <a href="https://wa.me/212648785417?text=Bonjour%20Mohamed%2C%20je%20voudrais%20v%C3%A9rifier%20la%20disponibilit%C3%A9..." target="_blank" class="btn btn-gold" style="white-space:nowrap;padding:12px 20px;font-size:.78rem;">
+        <i class="fa-solid fa-magnifying-glass"></i> Vérifier
+      </a>
+    </div>
+  </div>
+  <div class="scroll-hint">
+    <div class="scroll-line"></div>
+    <span class="scroll-text">Défiler</span>
+  </div>
+</section>
+
+<!-- GALLERY HERO -->
+<section id="gallery-hero">
+  <div class="gallery-hero-grid">
+    <div class="ghi">
+      <a href="https://images.unsplash.com/photo-1509316785289-025f5b846b35?w=1600&q=90" class="glightbox" data-gallery="hg" data-description="Dunes de l'Erg Chebbi — Merzouga">
+        <img src="https://images.unsplash.com/photo-1509316785289-025f5b846b35?w=1200&q=85" alt="Dunes Erg Chebbi" loading="lazy"/>
+      </a>
+      <div class="ghi-overlay"><div class="ghi-label"><i class="fa-solid fa-mountain-sun"></i> Dunes de l'Erg Chebbi</div></div>
+    </div>
+    <div class="ghi">
+      <a href="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=1200&q=90" class="glightbox" data-gallery="hg" data-description="Suite avec vue sur les dunes">
+        <img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=700&q=85" alt="Suite" loading="lazy"/>
+      </a>
+      <div class="ghi-overlay"><div class="ghi-label"><i class="fa-solid fa-bed"></i> Suite Dunes</div></div>
+    </div>
+    <div class="ghi">
+      <a href="https://images.unsplash.com/photo-1539667373938-97e97fcafeed?w=1200&q=90" class="glightbox" data-gallery="hg" data-description="Balade chameau au coucher du soleil">
+        <img src="https://images.unsplash.com/photo-1539667373938-97e97fcafeed?w=700&q=85" alt="Chameau" loading="lazy"/>
+      </a>
+      <div class="ghi-overlay"><div class="ghi-label"><i class="fa-solid fa-person-walking-dashed-line-arrow-right"></i> Balade chameau</div></div>
+    </div>
+    <div class="ghi">
+      <a href="https://images.unsplash.com/photo-1548013146-72479768bada?w=1200&q=90" class="glightbox" data-gallery="hg" data-description="Coucher de soleil Sahara">
+        <img src="https://images.unsplash.com/photo-1548013146-72479768bada?w=700&q=85" alt="Coucher de soleil" loading="lazy"/>
+      </a>
+      <div class="ghi-overlay"><div class="ghi-label"><i class="fa-regular fa-sun"></i> Coucher de soleil</div></div>
+    </div>
+    <div class="ghi">
+      <a href="#galerie">
+        <img src="https://images.unsplash.com/photo-1419242902214-272b3f66ee7a?w=700&q=85" alt="Ciel étoilé" loading="lazy"/>
+        <div class="ghi-more-btn"><i class="fa-solid fa-images"></i> Voir toute la galerie</div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="about-inner">
+    <div class="about-grid">
+      <div class="about-img-stack fade-left">
+        <div class="about-img-main">
+          <img src="https://images.unsplash.com/photo-1596394516093-501ba68a0ba6?w=900&q=85" alt="Vue dunes" loading="lazy"/>
+        </div>
+        <div class="about-img-float">
+          <img src="https://images.unsplash.com/photo-1553913861-c0fddf2619ee?w=400&q=85" alt="Terrasse" loading="lazy"/>
+        </div>
+        <div class="about-badge-float">
+          <div class="num">+500</div>
+          <div class="lbl">Familles<br>accueillies</div>
+        </div>
+      </div>
+      <div class="fade-right">
+        <div class="section-label" style="justify-content:flex-start"><i class="fa-solid fa-gem"></i> La Résidence</div>
+        <h2 class="section-title">Une oasis secrète<br>au royaume des dunes</h2>
+        <p class="section-sub" style="margin-bottom:0">À Ksar Merzouga Est, à quelques pas des dunes dorées de l'Erg Chebbi, <strong>Chez Mohamed</strong> vous ouvre les portes d'une résidence familiale unique, pensée pour ceux qui cherchent l'authenticité, le ressourcement et l'aventure saharienne.</p>
+        <div class="about-highlights">
+          <div class="highlight-card fade-up">
+            <div class="hc-icon"><i class="fa-solid fa-building"></i></div>
+            <div class="hc-num">6</div>
+            <div class="hc-label">Appartements privés<br>avec terrasse</div>
+          </div>
+          <div class="highlight-card fade-up" style="transition-delay:.1s">
+            <div class="hc-icon"><i class="fa-solid fa-fire"></i></div>
+            <div class="hc-num">45°C</div>
+            <div class="hc-label">Sable thérapeutique<br>naturel du Sahara</div>
+          </div>
+          <div class="highlight-card fade-up" style="transition-delay:.2s">
+            <div class="hc-icon"><i class="fa-solid fa-road"></i></div>
+            <div class="hc-num">2h</div>
+            <div class="hc-label">De Ouarzazate,<br>navette disponible</div>
+          </div>
+          <div class="highlight-card fade-up" style="transition-delay:.3s">
+            <div class="hc-icon"><i class="fa-solid fa-star"></i></div>
+            <div class="hc-num">4.9</div>
+            <div class="hc-label">Note moyenne<br>200+ séjours</div>
+          </div>
+        </div>
+        <p style="font-size:.9rem;color:var(--text-mid);line-height:1.75;margin-bottom:24px">Chaque appartement dispose d'une <strong>terrasse privée face aux dunes</strong>, d'une cuisine équipée et d'un espace de vie confortable. La résidence est idéalement placée pour accéder facilement à l'ensablement thérapeutique, aux balades en chameau et aux excursions dans le grand Erg.</p>
+        <div class="about-contact-row">
+          <div class="contact-host">
+            <div class="host-avatar"><i class="fa-solid fa-user"></i></div>
+            <div>
+              <div class="host-name">Mohamed — Votre hôte</div>
+              <div class="host-sub">Disponible 7j/7 · Français, Arabe, Anglais</div>
+            </div>
+          </div>
+          <a href="https://wa.me/212648785417?text=Bonjour%20Mohamed%2C%20je%20souhaite%20en%20savoir%20plus..." target="_blank" class="btn btn-whatsapp btn-sm"><i class="fa-brands fa-whatsapp"></i> Contacter Mohamed</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- THERAPIE -->
+<section id="therapie">
+  <canvas id="starCanvas"></canvas>
+  <div class="therapie-inner">
+    <div class="therapie-header fade-up">
+      <div class="section-label"><i class="fa-solid fa-heart-pulse"></i> Bien-être ancestral</div>
+      <h2 class="section-title light">Le Sahara soigne.<br>La science confirme.</h2>
+      <p class="section-sub light" style="margin:0 auto;max-width:600px">L'ensablement thérapeutique de Merzouga — un trésor naturel reconnu à travers le monde depuis des siècles</p>
+    </div>
+    <div class="therapie-grid">
+      <div class="therapie-img fade-left">
+        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=900&q=85" alt="Thérapie sable" loading="lazy"/>
+        <div class="therapie-img-badge">
+          <i class="fa-solid fa-temperature-high"></i>
+          <div class="therapie-img-badge-text"><strong>45 — 55°C</strong> Température naturelle du sable de l'Erg Chebbi en été</div>
+        </div>
+      </div>
+      <div class="fade-right">
+        <p class="therapie-intro">« Dans le désert de l'Erg Chebbi, sous une chaleur enveloppante, le sable du Sahara devient médecin. Des milliers de visiteurs du monde entier font le voyage chaque année pour cette pratique ancestrale. »</p>
+        <div class="steps-list">
+          <div class="step-row">
+            <div class="step-num">1</div>
+            <div><div class="step-ttl">Chaleur naturelle du sable saharien</div><div class="step-txt">Le sable de l'Erg Chebbi atteint naturellement 45-55°C sous le soleil d'été, créant une chaleur thérapeutique unique et constante.</div></div>
+          </div>
+          <div class="step-row">
+            <div class="step-num">2</div>
+            <div><div class="step-ttl">Immersion encadrée par Mohamed</div><div class="step-txt">Le corps est enterré 10 à 20 minutes sous supervision attentive. Mohamed accompagne chaque séance avec l'expérience de sa famille berbère.</div></div>
+          </div>
+          <div class="step-row">
+            <div class="step-num">3</div>
+            <div><div class="step-ttl">Soulagement profond &amp; régénération</div><div class="step-txt">Transpiration intense, élimination des toxines, soulagement musculaire et articulaire. Les effets se ressentent dès la première séance.</div></div>
+          </div>
+        </div>
+        <div class="benefits-row">
+          <div class="ben-chip"><i class="fa-solid fa-bone"></i> Rhumatismes</div>
+          <div class="ben-chip"><i class="fa-solid fa-person-walking"></i> Douleurs dos</div>
+          <div class="ben-chip"><i class="fa-solid fa-hand-dots"></i> Psoriasis</div>
+          <div class="ben-chip"><i class="fa-solid fa-battery-half"></i> Fatigue &amp; stress</div>
+          <div class="ben-chip"><i class="fa-solid fa-heart"></i> Circulation</div>
+          <div class="ben-chip"><i class="fa-solid fa-droplet"></i> Reins</div>
+        </div>
+      </div>
+    </div>
+    <div class="therapie-quote fade-up">
+      <i class="fa-solid fa-quote-left"></i>
+      <div>
+        <p class="tq-text">« Après 3 séances d'ensablement chez Mohamed, j'ai retrouvé une mobilité que je n'avais plus depuis 5 ans. Ce n'est pas de la magie — c'est le Sahara. »</p>
+        <div class="tq-author"><i class="fa-solid fa-star" style="color:var(--gold)"></i> Mme Fatima B., Casablanca — Cure rhumatismes 2024</div>
+      </div>
+    </div>
+    <div class="med-note fade-up"><i class="fa-solid fa-circle-info"></i> Pratique de bien-être ancestrale. Ne remplace pas un suivi médical professionnel.</div>
+  </div>
+</section>
+
+<!-- POETIC -->
+<section id="poetic">
+  <canvas id="poeticCanvas"></canvas>
+  <div class="poetic-inner">
+    <span class="poetic-ornament">✦ ✦ ✦</span>
+    <p class="poetic-text">« Il existe des endroits sur terre où le temps ralentit,<br>où le silence prend la forme du <span>sable chaud</span>,<br>où chaque coucher de soleil est une <span>promesse tenue</span>.<br><br>Merzouga est l'un de ces endroits.<br><span>La Perle des Sables</span> — Chez Mohamed — est votre porte d'entrée. »</p>
+    <span class="poetic-ornament" style="margin-top:36px;display:block">✦ ✦ ✦</span>
+  </div>
+</section>
+
+<!-- APPARTEMENTS -->
+<section id="appartements">
+  <div class="appart-inner">
+    <div class="appart-header fade-up">
+      <div class="section-label" style="justify-content:center"><i class="fa-solid fa-building-columns"></i> Hébergements</div>
+      <h2 class="section-title">Votre havre privé face aux dunes</h2>
+      <p class="section-sub">Six appartements indépendants, chacun une invitation au repos absolu, chacun une porte ouverte sur l'immensité dorée du Sahara.</p>
+    </div>
+    <div class="swiper appart-swiper">
+      <div class="swiper-wrapper">
+
+        <div class="swiper-slide"><div class="apt-card">
+          <div class="apt-img"><img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=800&q=85" alt="Suite Dunes" loading="lazy"/><div class="apt-badge">Suite Luxe</div><div class="apt-cap"><i class="fa-solid fa-users"></i> 2–4 pers.</div></div>
+          <div class="apt-body"><h3 class="apt-name">Suite Dunes</h3><p class="apt-desc">Salon raffiné, chambre lumineuse, kitchenette, salle de bain en tadelakt. Terrasse privée avec vue directe sur l'Erg Chebbi.</p>
+          <div class="apt-amenities"><span class="amen-tag"><i class="fa-solid fa-snowflake"></i> Clim</span><span class="amen-tag"><i class="fa-solid fa-wifi"></i> WiFi</span><span class="amen-tag"><i class="fa-solid fa-utensils"></i> Cuisine</span><span class="amen-tag"><i class="fa-solid fa-bath"></i> SDB</span><span class="amen-tag"><i class="fa-solid fa-mountain-sun"></i> Vue Dunes</span></div>
+          <div class="apt-footer"><div class="apt-price"><div class="from">À partir de</div><div class="amount">89€</div><div class="unit">/ nuit</div></div>
+          <a href="https://wa.me/212648785417?text=Bonjour%20Mohamed%2C%20je%20suis%20int%C3%A9ress%C3%A9%20par%20la%20Suite%20Dunes..." target="_blank" class="btn btn-whatsapp btn-sm"><i class="fa-brands fa-whatsapp"></i> Réserver</a></div></div>
+        </div></div>
+
+        <div class="swiper-slide"><div class="apt-card">
+          <div class="apt-img"><img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=800&q=85" alt="Famille Sahara" loading="lazy"/><div class="apt-badge">Famille</div><div class="apt-cap"><i class="fa-solid fa-users"></i> 4–6 pers.</div></div>
+          <div class="apt-body"><h3 class="apt-name">Appartement Famille Sahara</h3><p class="apt-desc">2 chambres, grand salon, cuisine équipée, 2 SDB, grande terrasse panoramique. Idéal pour les familles avec enfants.</p>
+          <div class="apt-amenities"><span class="amen-tag"><i class="fa-solid fa-snowflake"></i> Clim</span><span class="amen-tag"><i class="fa-solid fa-wifi"></i> WiFi</span><span class="amen-tag"><i class="fa-solid fa-utensils"></i> Cuisine</span><span class="amen-tag"><i class="fa-solid fa-bath"></i> 2 SDB</span><span class="amen-tag"><i class="fa-solid fa-car"></i> Parking</span></div>
+          <div class="apt-footer"><div class="apt-price"><div class="from">À partir de</div><div class="amount">149€</div><div class="unit">/ nuit</div></div>
+          <a href="https://wa.me/212648785417?text=Bonjour%20Mohamed%2C%20je%20suis%20int%C3%A9ress%C3%A9%20par%20l%27Appartement%20Famille..." target="_blank" class="btn btn-whatsapp btn-sm"><i class="fa-brands fa-whatsapp"></i> Réserver</a></div></div>
+        </div></div>
+
+        <div class="swiper-slide"><div class="apt-card">
+          <div class="apt-img"><img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=800&q=85" alt="Étoile du Désert" loading="lazy"/><div class="apt-badge">Romantique</div><div class="apt-cap"><i class="fa-solid fa-users"></i> 2 pers.</div></div>
+          <div class="apt-body"><h3 class="apt-name">Étoile du Désert</h3><p class="apt-desc">Suite intime pour couples. Décoration berbère authentique, terrasse sous les étoiles. L'escapade romantique par excellence.</p>
+          <div class="apt-amenities"><span class="amen-tag"><i class="fa-solid fa-snowflake"></i> Clim</span><span class="amen-tag"><i class="fa-solid fa-wifi"></i> WiFi</span><span class="amen-tag"><i class="fa-solid fa-sun"></i> Terrasse étoilée</span><span class="amen-tag"><i class="fa-solid fa-mountain-sun"></i> Vue Dunes</span></div>
+          <div class="apt-footer"><div class="apt-price"><div class="from">À partir de</div><div class="amount">119€</div><div class="unit">/ nuit</div></div>
+          <a href="https://wa.me/212648785417?text=Bonjour%20Mohamed%2C%20je%20suis%20int%C3%A9ress%C3%A9%20par%20l%27%C3%89toile%20du%20D%C3%A9sert..." target="_blank" class="btn btn-whatsapp btn-sm"><i class="fa-brands fa-whatsapp"></i> Réserver</a></div></div>
+        </div></div>
+
+        <div class="swiper-slide"><div class="apt-card">
+          <div class="apt-img"><img src="https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=800&q=85" alt="Nuit Berbère" loading="lazy"/><div class="apt-badge">Authentique</div><div class="apt-cap"><i class="fa-solid fa-users"></i> 2–3 pers.</div></div>
+          <div class="apt-body"><h3 class="apt-name">Nuit Berbère</h3><p class="apt-desc">Décoration artisanale berbère, tapis à la main, mobilier en bois de thuya. Un voyage dans l'authenticité nomade marocaine.</p>
+          <div class="apt-amenities"><span class="amen-tag"><i class="fa-solid fa-snowflake"></i> Clim</span><span class="amen-tag"><i class="fa-solid fa-wifi"></i> WiFi</span><span class="amen-tag"><i class="fa-solid fa-utensils"></i> Cuisine</span><span class="amen-tag"><i class="fa-solid fa-mountain-sun"></i> Vue Dunes</span></div>
+          <div class="apt-footer"><div class="apt-price"><div class="from">À partir de</div><div class="amount">95€</div><div class="unit">/ nuit</div></div>
+          <a href="https://wa.me/212648785417?text=Bonjour%20Mohamed%2C%20je%20suis%20int%C3%A9ress%C3%A9%20par%20la%20Nuit%20Berb%C3%A8re..." target="_blank" class="btn btn-whatsapp btn-sm"><i class="fa-brands fa-whatsapp"></i> Réserver</a></div></div>
+        </div></div>
+
+        <div class="swiper-slide"><div class="apt-card">
+          <div class="apt-img"><img src="https://images.unsplash.com/photo-1584132967334-10e028bd69f7?w=800&q=85" alt="L'Oasis" loading="lazy"/><div class="apt-badge">Bien-être</div><div class="apt-cap"><i class="fa-solid fa-users"></i> 2–4 pers.</div></div>
+          <div class="apt-body"><h3 class="apt-name">L'Oasis</h3><p class="apt-desc">Dédié aux curistes. Accès direct à l'espace ensablement, thé de bienvenue et suivi quotidien par Mohamed inclus.</p>
+          <div class="apt-amenities"><span class="amen-tag"><i class="fa-solid fa-snowflake"></i> Clim</span><span class="amen-tag"><i class="fa-solid fa-wifi"></i> WiFi</span><span class="amen-tag"><i class="fa-solid fa-heart-pulse"></i> Thérapie</span><span class="amen-tag"><i class="fa-solid fa-mountain-sun"></i> Vue Dunes</span></div>
+          <div class="apt-footer"><div class="apt-price"><div class="from">À partir de</div><div class="amount">105€</div><div class="unit">/ nuit</div></div>
+          <a href="https://wa.me/212648785417?text=Bonjour%20Mohamed%2C%20je%20suis%20int%C3%A9ress%C3%A9%20par%20L%27Oasis..." target="_blank" class="btn btn-whatsapp btn-sm"><i class="fa-brands fa-whatsapp"></i> Réserver</a></div></div>
+        </div></div>
+
+        <div class="swiper-slide"><div class="apt-card">
+          <div class="apt-img"><img src="https://images.unsplash.com/photo-1562438668-bcf0ca6578f0?w=800&q=85" alt="Dune d'Or" loading="lazy"/><div class="apt-badge">Premium</div><div class="apt-cap"><i class="fa-solid fa-users"></i> 2–6 pers.</div></div>
+          <div class="apt-body"><h3 class="apt-name">Dune d'Or</h3><p class="apt-desc">Notre appartement premium. Salon panoramique vitré face aux dunes, cuisine gastronomique, grande terrasse lounge privée.</p>
+          <div class="apt-amenities"><span class="amen-tag"><i class="fa-solid fa-snowflake"></i> Clim</span><span class="amen-tag"><i class="fa-solid fa-wifi"></i> WiFi Fibre</span><span class="amen-tag"><i class="fa-solid fa-utensils"></i> Cuisine gastro</span><span class="amen-tag"><i class="fa-solid fa-bath"></i> 2 SDB</span></div>
+          <div class="apt-footer"><div class="apt-price"><div class="from">À partir de</div><div class="amount">195€</div><div class="unit">/ nuit</div></div>
+          <a href="https://wa.me/212648785417?text=Bonjour%20Mohamed%2C%20je%20suis%20int%C3%A9ress%C3%A9%20par%20la%20Dune%20d%27Or..." target="_blank" class="btn btn-whatsapp btn-sm"><i class="fa-brands fa-whatsapp"></i> Réserver</a></div></div>
+        </div></div>
+
+      </div>
+      <div class="swiper-pagination"></div>
+      <div class="swiper-button-prev"></div>
+      <div class="swiper-button-next"></div>
+    </div>
+  </div>
+</section>
+
+<!-- PACKS -->
+<section id="packs">
+  <div class="packs-inner">
+    <div class="packs-header fade-up">
+      <div class="section-label" style="justify-content:center"><i class="fa-solid fa-wand-magic-sparkles"></i> Nos formules</div>
+      <h2 class="section-title light">Composez votre évasion parfaite</h2>
+      <p class="section-sub light" style="margin:0 auto;max-width:580px">Des formules pensées pour chaque voyageur — toutes réservables directement via WhatsApp chez Mohamed</p>
+    </div>
+    <div class="packs-grid fade-up">
+
+      <div class="pack-card featured">
+        <div class="pack-featured-badge"><i class="fa-solid fa-star"></i> Best-seller</div>
+        <div class="pack-img"><img src="https://images.unsplash.com/photo-1509316785289-025f5b846b35?w=700&q=80" alt="Détente Pure" loading="lazy"/><div class="pack-img-overlay"></div></div>
+        <div class="pack-body">
+          <div class="pack-icon"><i class="fa-solid fa-spa"></i></div>
+          <div class="pack-name">Détente Pure</div>
+          <div class="pack-dur"><i class="fa-regular fa-moon"></i> 2 nuits minimum</div>
+          <ul class="pack-includes">
+            <li><i class="fa-solid fa-check"></i> Hébergement appartement Dunes</li>
+            <li><i class="fa-solid fa-check"></i> 2 séances ensablement thérapeutique</li>
+            <li><i class="fa-solid fa-check"></i> Petit-déjeuner berbère maison</li>
+            <li><i class="fa-solid fa-check"></i> Thé du désert à l'arrivée</li>
+            <li><i class="fa-solid fa-check"></i> Balade chameau coucher de soleil</li>
+          </ul>
+        </div>
+        <div class="pack-footer">
+          <div class="pack-price"><div class="from">À partir de</div><div class="amount">249€</div><div class="unit">/ personne</div></div>
+          <a href="https://wa.me/212648785417?text=Bonjour%20Mohamed%2C%20je%20voudrais%20r%C3%A9server%20le%20Pack%20D%C3%A9tente%20Pure..." target="_blank" class="btn btn-gold btn-sm"><i class="fa-brands fa-whatsapp"></i> Réserver</a>
+        </div>
+      </div>
+
+      <div class="pack-card">
+        <div class="pack-img"><img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=700&q=80" alt="Thérapie" loading="lazy"/><div class="pack-img-overlay"></div></div>
+        <div class="pack-body">
+          <div class="pack-icon"><i class="fa-solid fa-hand-holding-heart"></i></div>
+          <div class="pack-name">Thérapie &amp; Soins</div>
+          <div class="pack-dur"><i class="fa-regular fa-moon"></i> 3 nuits minimum</div>
+          <ul class="pack-includes">
+            <li><i class="fa-solid fa-check"></i> Appartement Famille Sahara</li>
+            <li><i class="fa-solid fa-check"></i> Cure 5 séances ensablement</li>
+            <li><i class="fa-solid fa-check"></i> Programme détox (3 repas/j)</li>
+            <li><i class="fa-solid fa-check"></i> Massage huiles d'argan</li>
+            <li><i class="fa-solid fa-check"></i> Suivi quotidien par Mohamed</li>
+            <li><i class="fa-solid fa-check"></i> Navette Errachidia incluse</li>
+          </ul>
+        </div>
+        <div class="pack-footer">
+          <div class="pack-price"><div class="from">À partir de</div><div class="amount">599€</div><div class="unit">/ personne</div></div>
+          <a href="https://wa.me/212648785417?text=Bonjour%20Mohamed%2C%20je%20voudrais%20r%C3%A9server%20le%20Pack%20Th%C3%A9rapie..." target="_blank" class="btn btn-gold btn-sm"><i class="fa-brands fa-whatsapp"></i> Réserver</a>
+        </div>
+      </div>
+
+      <div class="pack-card">
+        <div class="pack-img"><img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=700&q=80" alt="Aventure" loading="lazy"/><div class="pack-img-overlay"></div></div>
+        <div class="pack-body">
+          <div class="pack-icon"><i class="fa-solid fa-motorcycle"></i></div>
+          <div class="pack-name">Aventure Désert</div>
+          <div class="pack-dur"><i class="fa-regular fa-moon"></i> 2 nuits minimum</div>
+          <ul class="pack-includes">
+            <li><i class="fa-solid fa-check"></i> Hébergement Étoile du Désert</li>
+            <li><i class="fa-solid fa-check"></i> Tour quad 2h dans les dunes</li>
+            <li><i class="fa-solid fa-check"></i> Excursion 4x4 full-day</li>
+            <li><i class="fa-solid fa-check"></i> Chameau coucher de soleil</li>
+            <li><i class="fa-solid fa-check"></i> Dîner méchoui traditionnel</li>
+            <li><i class="fa-solid fa-check"></i> Bivouac étoiles (option +)</li>
+          </ul>
+        </div>
+        <div class="pack-footer">
+          <div class="pack-price"><div class="from">À partir de</div><div class="amount">319€</div><div class="unit">/ personne</div></div>
+          <a href="https://wa.me/212648785417?text=Bonjour%20Mohamed%2C%20je%20voudrais%20r%C3%A9server%20le%20Pack%20Aventure..." target="_blank" class="btn btn-gold btn-sm"><i class="fa-brands fa-whatsapp"></i> Réserver</a>
+        </div>
+      </div>
+
+      <div class="pack-card">
+        <div class="pack-img"><img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?w=700&q=80" alt="Famille" loading="lazy"/><div class="pack-img-overlay"></div></div>
+        <div class="pack-body">
+          <div class="pack-icon"><i class="fa-solid fa-house-heart"></i></div>
+          <div class="pack-name">Tout Inclus Famille</div>
+          <div class="pack-dur"><i class="fa-regular fa-moon"></i> 4 nuits minimum</div>
+          <ul class="pack-includes">
+            <li><i class="fa-solid fa-check"></i> Grand appart famille (6 pers.)</li>
+            <li><i class="fa-solid fa-check"></i> Pension complète maison</li>
+            <li><i class="fa-solid fa-check"></i> 3 séances ensablement adultes</li>
+            <li><i class="fa-solid fa-check"></i> Quad enfants sécurisé</li>
+            <li><i class="fa-solid fa-check"></i> Soirée gnawa live + dîner désert</li>
+          </ul>
+        </div>
+        <div class="pack-footer">
+          <div class="pack-price"><div class="from">À partir de</div><div class="amount">1490€</div><div class="unit">/ famille</div></div>
+          <a href="https://wa.me/212648785417?text=Bonjour%20Mohamed%2C%20je%20voudrais%20r%C3%A9server%20le%20Pack%20Famille..." target="_blank" class="btn btn-gold btn-sm"><i class="fa-brands fa-whatsapp"></i> Réserver</a>
+        </div>
+      </div>
+
+      <div class="pack-card">
+        <div class="pack-img"><img src="https://images.unsplash.com/photo-1542396601-dca920ea2807?w=700&q=80" alt="Couple" loading="lazy"/><div class="pack-img-overlay"></div></div>
+        <div class="pack-body">
+          <div class="pack-icon"><i class="fa-solid fa-heart-circle-plus"></i></div>
+          <div class="pack-name">Escapade Couple</div>
+          <div class="pack-dur"><i class="fa-regular fa-moon"></i> 2 nuits</div>
+          <ul class="pack-includes">
+            <li><i class="fa-solid fa-check"></i> Suite romantique vue dunes</li>
+            <li><i class="fa-solid fa-check"></i> Dîner aux chandelles sous les étoiles</li>
+            <li><i class="fa-solid fa-check"></i> Hammam privatif huiles essentielles</li>
+            <li><i class="fa-solid fa-check"></i> Chameau lever du soleil</li>
+            <li><i class="fa-solid fa-check"></i> Séance photo offerte</li>
+          </ul>
+        </div>
+        <div class="pack-footer">
+          <div class="pack-price"><div class="from">À partir de</div><div class="amount">389€</div><div class="unit">/ couple</div></div>
+          <a href="https://wa.me/212648785417?text=Bonjour%20Mohamed%2C%20je%20voudrais%20r%C3%A9server%20le%20Pack%20Couple..." target="_blank" class="btn btn-gold btn-sm"><i class="fa-brands fa-whatsapp"></i> Réserver</a>
+        </div>
+      </div>
+
+      <div class="pack-card">
+        <div class="pack-img"><img src="https://images.unsplash.com/photo-1501854140801-50d01698950b?w=700&q=80" alt="Sur mesure" loading="lazy"/><div class="pack-img-overlay"></div></div>
+        <div class="pack-body">
+          <div class="pack-icon"><i class="fa-solid fa-puzzle-piece"></i></div>
+          <div class="pack-name">Sur Mesure</div>
+          <div class="pack-dur"><i class="fa-regular fa-moon"></i> Durée au choix</div>
+          <ul class="pack-includes">
+            <li><i class="fa-solid fa-sliders"></i> Durée &amp; appartement au choix</li>
+            <li><i class="fa-solid fa-sliders"></i> Activités sélectionnées</li>
+            <li><i class="fa-solid fa-sliders"></i> Repas inclus ou non</li>
+            <li><i class="fa-solid fa-sliders"></i> Thérapie à la carte</li>
+            <li><i class="fa-solid fa-sliders"></i> Transferts &amp; extras</li>
+          </ul>
+        </div>
+        <div class="pack-footer">
+          <div class="pack-price"><div class="from" style="color:var(--gold)">Tarif</div><div class="amount" style="font-size:1.1rem">à la carte</div></div>
+          <a href="https://wa.me/212648785417?text=Bonjour%20Mohamed%2C%20je%20voudrais%20cr%C3%A9er%20un%20s%C3%A9jour%20sur%20mesure..." target="_blank" class="btn btn-gold btn-sm"><i class="fa-brands fa-whatsapp"></i> Discuter</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ACTIVITÉS -->
+<section id="activites">
+  <div class="act-inner">
+    <div class="act-header fade-up">
+      <div class="section-label" style="justify-content:center"><i class="fa-solid fa-map-location-dot"></i> Expériences</div>
+      <h2 class="section-title">L'aventure commence à votre porte</h2>
+      <p class="section-sub">Chaque journée, une nouvelle découverte. Chaque activité, une rencontre intime avec le désert.</p>
+    </div>
+    <div class="act-grid fade-up">
+      <div class="act-item"><img src="https://images.unsplash.com/photo-1539667373938-97e97fcafeed?w=900&q=85" alt="Chameau" loading="lazy"/><div class="act-over"><div class="act-ico"><i class="fa-solid fa-person-walking-dashed-line-arrow-right"></i></div><div class="act-name">Balade en chameau</div><div class="act-desc">Coucher &amp; lever du soleil sur les dunes</div></div></div>
+      <div class="act-item"><img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=700&q=85" alt="Quad" loading="lazy"/><div class="act-over"><div class="act-ico"><i class="fa-solid fa-motorcycle"></i></div><div class="act-name">Quad dans les dunes</div><div class="act-desc">Débutant à confirmé, encadré</div></div></div>
+      <div class="act-item"><img src="https://images.unsplash.com/photo-1501854140801-50d01698950b?w=900&q=85" alt="4x4" loading="lazy"/><div class="act-over"><div class="act-ico"><i class="fa-solid fa-truck-monster"></i></div><div class="act-name">Excursion 4x4</div><div class="act-desc">Erg Chebbi, Oasis, Gorges du Todra</div></div></div>
+      <div class="act-item"><img src="https://images.unsplash.com/photo-1419242902214-272b3f66ee7a?w=700&q=85" alt="Bivouac" loading="lazy"/><div class="act-over"><div class="act-ico"><i class="fa-solid fa-star"></i></div><div class="act-name">Bivouac étoiles</div><div class="act-desc">Nuit en tente berbère luxe</div></div></div>
+      <div class="act-item"><img src="https://images.unsplash.com/photo-1540979388789-6cee28a1cdc9?w=700&q=85" alt="Hammam" loading="lazy"/><div class="act-over"><div class="act-ico"><i class="fa-solid fa-droplet"></i></div><div class="act-name">Hammam &amp; massage argan</div><div class="act-desc">Tradition millénaire marocaine</div></div></div>
+      <div class="act-item"><img src="https://images.unsplash.com/photo-1548013146-72479768bada?w=900&q=85" alt="Photo" loading="lazy"/><div class="act-over"><div class="act-ico"><i class="fa-solid fa-camera"></i></div><div class="act-name">Shooting photo désert</div><div class="act-desc">Couchers de soleil inoubliables</div></div></div>
+      <div class="act-item"><img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?w=700&q=85" alt="Musique" loading="lazy"/><div class="act-over"><div class="act-ico"><i class="fa-solid fa-music"></i></div><div class="act-name">Soirée gnawa live</div><div class="act-desc">Musique &amp; danses berbères</div></div></div>
+      <div class="act-item"><img src="https://images.unsplash.com/photo-1551218808-94e220e084d2?w=700&q=85" alt="Cuisine" loading="lazy"/><div class="act-over"><div class="act-ico"><i class="fa-solid fa-bowl-food"></i></div><div class="act-name">Cours cuisine marocaine</div><div class="act-desc">Tajine, couscous avec Mohamed</div></div></div>
+      <div class="act-item"><img src="https://images.unsplash.com/photo-1446776877081-d282a0f896e2?w=700&q=85" alt="Astronomie" loading="lazy"/><div class="act-over"><div class="act-ico"><i class="fa-solid fa-star"></i></div><div class="act-name">Astronomie nocturne</div><div class="act-desc">Ciel sans pollution, télescope fourni</div></div></div>
+      <div class="act-item"><img src="https://images.unsplash.com/photo-1509316785289-025f5b846b35?w=700&q=85" alt="Trekking" loading="lazy"/><div class="act-over"><div class="act-ico"><i class="fa-solid fa-route"></i></div><div class="act-name">Trekking dromadaire</div><div class="act-desc">Expédition 1 à 2 jours dans le grand Erg</div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- TEMOIGNAGES -->
+<section id="temoignages">
+  <div class="temo-inner">
+    <div class="temo-header fade-up">
+      <div class="section-label" style="justify-content:center;color:var(--gold-pale)"><i class="fa-solid fa-quote-left"></i> Ils témoignent</div>
+      <h2 class="section-title light">Ce que nos hôtes disent de Mohamed</h2>
+    </div>
+    <div class="rating-bar fade-up">
+      <div class="rating-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+      <span class="rating-score">4,9 / 5</span>
+      <span class="rating-count">— 200+ séjours · Google &amp; Booking</span>
+    </div>
+    <div class="swiper temo-swiper">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide"><div class="temo-card"><div class="temo-head"><img src="https://randomuser.me/api/portraits/women/44.jpg" class="temo-avatar" alt="Sophie"/><div><div class="temo-name">Sophie M.</div><div class="temo-origin"><i class="fa-solid fa-location-dot"></i> Lyon, France</div><div class="temo-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div></div><span class="temo-type">Couple</span></div><p class="temo-body">« Mohamed est un hôte exceptionnel. Sa gentillesse, sa disponibilité et sa connaissance du désert ont rendu ce séjour inoubliable. La vue depuis notre terrasse était à couper le souffle. »</p><div class="temo-date"><i class="fa-regular fa-calendar"></i> Septembre 2024</div></div></div>
+        <div class="swiper-slide"><div class="temo-card"><div class="temo-head"><img src="https://randomuser.me/api/portraits/men/32.jpg" class="temo-avatar" alt="Ahmed"/><div><div class="temo-name">Ahmed K.</div><div class="temo-origin"><i class="fa-solid fa-location-dot"></i> Bruxelles, Belgique</div><div class="temo-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div></div><span class="temo-type">Cure thérapeutique</span></div><p class="temo-body">« Je souffre d'arthrose depuis 8 ans. Après 4 séances d'ensablement supervisées par Mohamed, la douleur avait considérablement diminué. La magie du Sahara est bien réelle. »</p><div class="temo-date"><i class="fa-regular fa-calendar"></i> Juillet 2024</div></div></div>
+        <div class="swiper-slide"><div class="temo-card"><div class="temo-head"><img src="https://randomuser.me/api/portraits/women/67.jpg" class="temo-avatar" alt="Marie-Claire"/><div><div class="temo-name">Marie-Claire D.</div><div class="temo-origin"><i class="fa-solid fa-location-dot"></i> Montréal, Canada</div><div class="temo-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div></div><span class="temo-type">Famille</span></div><p class="temo-body">« Mes 3 enfants parlent encore de ce voyage 6 mois plus tard. Le quad, les chameaux, la soirée gnawa… et Mohamed qui nous accueillait chaque matin avec son sourire et son thé. »</p><div class="temo-date"><i class="fa-regular fa-calendar"></i> Août 2024</div></div></div>
+        <div class="swiper-slide"><div class="temo-card"><div class="temo-head"><img src="https://randomuser.me/api/portraits/men/71.jpg" class="temo-avatar" alt="Klaus"/><div><div class="temo-name">Klaus W.</div><div class="temo-origin"><i class="fa-solid fa-location-dot"></i> Berlin, Allemagne</div><div class="temo-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div></div><span class="temo-type">Aventure</span></div><p class="temo-body">« L'excursion 4x4 organisée par Mohamed était époustouflante. Il connaît le désert comme sa poche. Le dîner méchoui sous les étoiles restera gravé dans ma mémoire. »</p><div class="temo-date"><i class="fa-regular fa-calendar"></i> Octobre 2024</div></div></div>
+        <div class="swiper-slide"><div class="temo-card"><div class="temo-head"><img src="https://randomuser.me/api/portraits/women/23.jpg" class="temo-avatar" alt="Nadia"/><div><div class="temo-name">Nadia B.</div><div class="temo-origin"><i class="fa-solid fa-location-dot"></i> Casablanca, Maroc</div><div class="temo-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div></div><span class="temo-type">Bien-être</span></div><p class="temo-body">« Appartement propre, bien équipé, terrasse avec vue magique. Mohamed est toujours disponible et de bon conseil. L'email perledessables17@gmail.com répond très rapidement. »</p><div class="temo-date"><i class="fa-regular fa-calendar"></i> Novembre 2024</div></div></div>
+      </div>
+      <div class="swiper-pagination"></div>
+      <div class="swiper-button-prev"></div>
+      <div class="swiper-button-next"></div>
+    </div>
+  </div>
+</section>
+
+<!-- GALERIE -->
+<section id="galerie">
+  <div class="gal-inner">
+    <div class="gal-header fade-up">
+      <div class="section-label" style="justify-content:center"><i class="fa-solid fa-images"></i> Galerie</div>
+      <h2 class="section-title">Vivez l'expérience en images</h2>
+      <p class="section-sub">Chaque photo est une invitation. Laissez-vous transporter à Ksar Merzouga Est avant même d'y poser les pieds.</p>
+    </div>
+    <div class="gal-filters fade-up">
+      <button class="gal-fbtn active" data-filter="all">Tous</button>
+      <button class="gal-fbtn" data-filter="dunes">Dunes</button>
+      <button class="gal-fbtn" data-filter="apparts">Appartements</button>
+      <button class="gal-fbtn" data-filter="activites">Activités</button>
+      <button class="gal-fbtn" data-filter="nuit">Nuits étoilées</button>
+    </div>
+    <div class="gal-grid fade-up">
+      <div class="gal-item" data-cat="dunes"><a href="https://images.unsplash.com/photo-1509316785289-025f5b846b35?w=1600&q=90" class="glightbox" data-gallery="mg" data-description="Dunes de l'Erg Chebbi"><img src="https://images.unsplash.com/photo-1509316785289-025f5b846b35?w=700&q=85" alt="Dunes" loading="lazy"/><div class="gal-over"><i class="fa-solid fa-expand"></i><span>Dunes de l'Erg Chebbi</span></div></a></div>
+      <div class="gal-item" data-cat="apparts"><a href="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=1400&q=90" class="glightbox" data-gallery="mg" data-description="Suite Dunes"><img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=600&q=85" alt="Suite" loading="lazy"/><div class="gal-over"><i class="fa-solid fa-expand"></i><span>Suite Dunes</span></div></a></div>
+      <div class="gal-item" data-cat="activites"><a href="https://images.unsplash.com/photo-1539667373938-97e97fcafeed?w=1400&q=90" class="glightbox" data-gallery="mg" data-description="Balade chameau"><img src="https://images.unsplash.com/photo-1539667373938-97e97fcafeed?w=600&q=85" alt="Chameau" loading="lazy"/><div class="gal-over"><i class="fa-solid fa-expand"></i><span>Balade en chameau</span></div></a></div>
+      <div class="gal-item" data-cat="dunes"><a href="https://images.unsplash.com/photo-1548013146-72479768bada?w=1400&q=90" class="glightbox" data-gallery="mg" data-description="Lumière dorée"><img src="https://images.unsplash.com/photo-1548013146-72479768bada?w=600&q=85" alt="Coucher" loading="lazy"/><div class="gal-over"><i class="fa-solid fa-expand"></i><span>Lumière dorée du Sahara</span></div></a></div>
+      <div class="gal-item" data-cat="nuit"><a href="https://images.unsplash.com/photo-1419242902214-272b3f66ee7a?w=1400&q=90" class="glightbox" data-gallery="mg" data-description="Ciel étoilé"><img src="https://images.unsplash.com/photo-1419242902214-272b3f66ee7a?w=600&q=85" alt="Étoiles" loading="lazy"/><div class="gal-over"><i class="fa-solid fa-expand"></i><span>Ciel étoilé du désert</span></div></a></div>
+      <div class="gal-item" data-cat="apparts"><a href="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=1400&q=90" class="glightbox" data-gallery="mg" data-description="Suite romantique"><img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=600&q=85" alt="Romantique" loading="lazy"/><div class="gal-over"><i class="fa-solid fa-expand"></i><span>Étoile du Désert</span></div></a></div>
+      <div class="gal-item" data-cat="activites"><a href="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1400&q=90" class="glightbox" data-gallery="mg" data-description="Quad dunes"><img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=85" alt="Quad" loading="lazy"/><div class="gal-over"><i class="fa-solid fa-expand"></i><span>Quad dans les dunes</span></div></a></div>
+      <div class="gal-item" data-cat="dunes"><a href="https://images.unsplash.com/photo-1596394516093-501ba68a0ba6?w=1400&q=90" class="glightbox" data-gallery="mg" data-description="Vue panoramique"><img src="https://images.unsplash.com/photo-1596394516093-501ba68a0ba6?w=600&q=85" alt="Panorama" loading="lazy"/><div class="gal-over"><i class="fa-solid fa-expand"></i><span>Vue panoramique dunes</span></div></a></div>
+    </div>
+    <div style="text-align:center;margin-top:40px" class="fade-up">
+      <a href="https://wa.me/212648785417?text=Bonjour%20Mohamed%2C%20pouvez-vous%20m%27envoyer%20plus%20de%20photos%20de%20la%20r%C3%A9sidence%3F" target="_blank" class="btn btn-whatsapp"><i class="fa-brands fa-whatsapp"></i> Demander plus de photos à Mohamed</a>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="faq-inner">
+    <div style="text-align:center;margin-bottom:64px" class="fade-up">
+      <div class="section-label" style="justify-content:center;color:var(--gold-pale)"><i class="fa-solid fa-circle-question"></i> Infos pratiques</div>
+      <h2 class="section-title light">Tout savoir avant de venir</h2>
+    </div>
+    <div class="faq-grid">
+      <div class="fade-left">
+        <div class="acc-item open"><button class="acc-trigger"><span class="acc-q">Comment se rendre à Merzouga ?</span><span class="acc-icon"><i class="fa-solid fa-plus"></i></span></button><div class="acc-body"><div class="acc-content">L'aéroport le plus proche est Errachidia (ERH, ~1h30) ou Ouarzazate (OZZ, ~2h30). Mohamed propose un service de navette depuis les deux aéroports. En bus CTM depuis Marrakech ou Fès, compter 8-10h.</div></div></div>
+        <div class="acc-item"><button class="acc-trigger"><span class="acc-q">Quelle est la meilleure saison pour l'ensablement ?</span><span class="acc-icon"><i class="fa-solid fa-plus"></i></span></button><div class="acc-body"><div class="acc-content">De juin à septembre, le sable atteint 45-55°C naturellement. Juillet-août sont les mois les plus efficaces. Mars-octobre est idéal pour les activités désert.</div></div></div>
+        <div class="acc-item"><button class="acc-trigger"><span class="acc-q">Les enfants peuvent-ils pratiquer l'ensablement ?</span><span class="acc-icon"><i class="fa-solid fa-plus"></i></span></button><div class="acc-body"><div class="acc-content">Déconseillé aux moins de 7 ans. Pour les 7-12 ans, Mohamed adapte la durée (5-10 min). Au-delà de 12 ans, pratique normale avec durée réduite.</div></div></div>
+        <div class="acc-item"><button class="acc-trigger"><span class="acc-q">Y a-t-il des contre-indications médicales ?</span><span class="acc-icon"><i class="fa-solid fa-plus"></i></span></button><div class="acc-body"><div class="acc-content">Déconseillé en cas de maladies cardiovasculaires, hypertension sévère, grossesse ou épilepsie. Consultez votre médecin au préalable.</div></div></div>
+        <div class="acc-item"><button class="acc-trigger"><span class="acc-q">Politique d'annulation ?</span><span class="acc-icon"><i class="fa-solid fa-plus"></i></span></button><div class="acc-body"><div class="acc-content">Annulation gratuite jusqu'à 72h avant l'arrivée. Mohamed est compréhensif et flexible — contactez-le directement sur WhatsApp en cas d'imprévu.</div></div></div>
+        <div class="acc-item"><button class="acc-trigger"><span class="acc-q">WiFi disponible dans le désert ?</span><span class="acc-icon"><i class="fa-solid fa-plus"></i></span></button><div class="acc-body"><div class="acc-content">Oui, tous les appartements disposent du WiFi. Connexion stable pour navigation et appels vidéo. En bivouac, profitez de la déconnexion totale !</div></div></div>
+      </div>
+      <div class="fade-right">
+        <div class="section-label" style="color:var(--gold-pale)"><i class="fa-solid fa-phone"></i> Coordonnées réelles</div>
+        <div class="arabic-welcome"><p>مرحباً بكم عند محمد — مرزوكة</p><span>Bienvenue chez Mohamed — Merzouga</span></div>
+        <div class="fci">
+          <div class="fci-item"><div class="fci-icon"><i class="fa-solid fa-location-dot"></i></div><div><div class="fci-label">Adresse</div><div class="fci-val">Ksar Merzouga Est</div><div class="fci-sub">Merzouga, Maroc — 52202</div></div></div>
+          <div class="fci-item"><div class="fci-icon"><i class="fa-brands fa-whatsapp"></i></div><div><div class="fci-label">WhatsApp &amp; Téléphone</div><div class="fci-val">+212 648 78 54 17</div><div class="fci-sub">00 32 4 85 91 01 56 (Belgique)</div></div></div>
+          <div class="fci-item"><div class="fci-icon"><i class="fa-solid fa-envelope"></i></div><div><div class="fci-label">Email</div><div class="fci-val">perledessables17@gmail.com</div><div class="fci-sub">Réponse sous 24h</div></div></div>
+          <div class="fci-item"><div class="fci-icon"><i class="fa-solid fa-clock"></i></div><div><div class="fci-label">Disponibilité</div><div class="fci-val">7j/7 — 8h à 21h</div><div class="fci-sub">Français · Arabe · Anglais</div></div></div>
+        </div>
+        <a href="https://wa.me/212648785417?text=Bonjour%20Mohamed%2C%20j%27ai%20une%20question..." target="_blank" class="btn btn-whatsapp" style="width:100%;justify-content:center"><i class="fa-brands fa-whatsapp"></i> Écrire à Mohamed maintenant</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RÉSERVATION -->
+<section id="reservation">
+  <div class="res-inner">
+    <div class="res-header fade-up">
+      <div class="section-label" style="justify-content:center;color:var(--gold-pale)"><i class="fa-solid fa-calendar-days"></i> Réservation</div>
+      <h2 class="section-title light">Réservez votre évasion au Sahara</h2>
+      <p class="section-sub light" style="margin:0 auto;max-width:560px">Remplissez ce formulaire et Mohamed vous confirmera votre séjour directement via WhatsApp sous 24h</p>
+    </div>
+    <div class="res-notice fade-up">
+      <i class="fa-brands fa-whatsapp" style="color:#25D366;font-size:1.6rem"></i>
+      <div class="res-notice-text"><strong><i class="fa-solid fa-bolt"></i> Réservation directe — Sans intermédiaire</strong>Chez Mohamed, tout se fait en direct via WhatsApp ou par email. Pas de frais de plateforme — vous payez le juste prix pour une expérience authentique. Votre demande sera traitée personnellement par Mohamed dans les 24h.</div>
+    </div>
+    <div class="res-form-card fade-up">
+      <div class="fgrid">
+        <div class="fg">
+          <label class="flabel"><i class="fa-solid fa-bed"></i> Type de séjour</label>
+          <select class="finput" id="sejourType" onchange="calcPrice()">
+            <option value="">Choisissez votre formule</option>
+            <option value="89">Appartement — Suite Dunes (89€/nuit)</option>
+            <option value="149">Appartement — Famille Sahara (149€/nuit)</option>
+            <option value="119">Appartement — Étoile du Désert (119€/nuit)</option>
+            <option value="249">Pack Détente Pure (249€/pers)</option>
+            <option value="599">Pack Thérapie &amp; Soins (599€/pers)</option>
+            <option value="319">Pack Aventure Désert (319€/pers)</option>
+            <option value="1490">Pack Tout Inclus Famille (1490€)</option>
+            <option value="389">Pack Escapade Couple (389€)</option>
+            <option value="0">Sur Mesure (à discuter)</option>
+          </select>
+        </div>
+        <div class="fg">
+          <label class="flabel"><i class="fa-regular fa-calendar"></i> Dates souhaitées</label>
+          <input type="text" class="finput" id="dateRange" placeholder="Arrivée → Départ"/>
+        </div>
+        <div class="fg">
+          <label class="flabel"><i class="fa-solid fa-user"></i> Adultes</label>
+          <select class="finput">
+            <option>1 adulte</option><option selected>2 adultes</option>
+            <option>3 adultes</option><option>4 adultes</option>
+            <option>5 adultes</option><option>6 adultes</option>
+          </select>
+        </div>
+        <div class="fg">
+          <label class="flabel"><i class="fa-solid fa-child"></i> Enfants</label>
+          <select class="finput">
+            <option>0 enfant</option><option>1 enfant</option>
+            <option>2 enfants</option><option>3 enfants</option><option>4 enfants</option>
+          </select>
+        </div>
+        <div class="fg full">
+          <label class="flabel"><i class="fa-solid fa-wand-magic-sparkles"></i> Activités souhaitées</label>
+          <div class="act-checks">
+            <label class="act-check"><input type="checkbox" data-price="35" onchange="calcPrice()"/><span class="act-check-lbl"><i class="fa-solid fa-person-walking-dashed-line-arrow-right"></i> Balade chameau</span><span class="act-check-price">+35€</span></label>
+            <label class="act-check"><input type="checkbox" data-price="55" onchange="calcPrice()"/><span class="act-check-lbl"><i class="fa-solid fa-motorcycle"></i> Quad 2h</span><span class="act-check-price">+55€</span></label>
+            <label class="act-check"><input type="checkbox" data-price="80" onchange="calcPrice()"/><span class="act-check-lbl"><i class="fa-solid fa-truck-monster"></i> Excursion 4x4</span><span class="act-check-price">+80€</span></label>
+            <label class="act-check"><input type="checkbox" data-price="65" onchange="calcPrice()"/><span class="act-check-lbl"><i class="fa-solid fa-star"></i> Bivouac étoiles</span><span class="act-check-price">+65€</span></label>
+            <label class="act-check"><input type="checkbox" data-price="45" onchange="calcPrice()"/><span class="act-check-lbl"><i class="fa-solid fa-droplet"></i> Hammam + Massage</span><span class="act-check-price">+45€</span></label>
+            <label class="act-check"><input type="checkbox" data-price="30" onchange="calcPrice()"/><span class="act-check-lbl"><i class="fa-solid fa-fire"></i> Ensablement (séance)</span><span class="act-check-price">+30€</span></label>
+            <label class="act-check"><input type="checkbox" data-price="40" onchange="calcPrice()"/><span class="act-check-lbl"><i class="fa-solid fa-camera"></i> Shooting photo pro</span><span class="act-check-price">+40€</span></label>
+            <label class="act-check"><input type="checkbox" data-price="50" onchange="calcPrice()"/><span class="act-check-lbl"><i class="fa-solid fa-plane-arrival"></i> Navette aéroport</span><span class="act-check-price">+50€</span></label>
+          </div>
+        </div>
+        <div class="fg">
+          <label class="flabel"><i class="fa-solid fa-user-tag"></i> Prénom &amp; Nom</label>
+          <input type="text" class="finput" id="guestName" placeholder="Votre nom complet"/>
+        </div>
+        <div class="fg">
+          <label class="flabel"><i class="fa-brands fa-whatsapp"></i> WhatsApp / Tél.</label>
+          <input type="tel" class="finput" id="guestPhone" placeholder="+33 6 XX XX XX XX"/>
+        </div>
+        <div class="fg">
+          <label class="flabel"><i class="fa-solid fa-envelope"></i> Email</label>
+          <input type="email" class="finput" id="guestEmail" placeholder="votre@email.com"/>
+        </div>
+        <div class="fg">
+          <label class="flabel"><i class="fa-solid fa-globe"></i> Pays d'origine</label>
+          <select class="finput">
+            <option>France</option><option>Maroc</option><option>Belgique</option>
+            <option>Canada</option><option>Allemagne</option><option>Pays-Bas</option>
+            <option>Espagne</option><option>Italie</option><option>Autre</option>
+          </select>
+        </div>
+        <div class="fg full">
+          <label class="flabel"><i class="fa-solid fa-comment-dots"></i> Message pour Mohamed</label>
+          <textarea class="finput" rows="4" id="guestMsg" placeholder="Précisez vos attentes, contraintes médicales, besoins particuliers..."></textarea>
+        </div>
+      </div>
+      <div class="price-box">
+        <div class="price-box-title"><i class="fa-solid fa-receipt"></i> Récapitulatif estimatif</div>
+        <div class="pline"><span>Hébergement / Pack sélectionné</span><span class="amt" id="baseAmt">—</span></div>
+        <div class="pline"><span>Activités supplémentaires</span><span class="amt" id="actAmt">0€</span></div>
+        <div class="pline total"><span>Total estimé</span><span class="amt" id="totalAmt">—</span></div>
+        <div class="pline" style="font-size:.76rem;color:var(--gold);margin-top:4px"><span>Prix final confirmé par Mohamed sur WhatsApp</span><span class="amt" id="depositAmt">—</span></div>
+      </div>
+      <div class="wa-submit-section">
+        <button class="btn btn-whatsapp" style="width:100%;justify-content:center;padding:18px;font-size:1rem" onclick="sendWA()"><i class="fa-brands fa-whatsapp"></i> Envoyer ma demande à Mohamed via WhatsApp</button>
+        <div class="wa-note"><i class="fa-solid fa-circle-info"></i> Votre demande s'ouvrira dans WhatsApp avec toutes vos informations pré-remplies</div>
+      </div>
+      <div class="trust-row">
+        <div class="trust-row-item"><i class="fa-solid fa-shield-halved"></i> Aucun frais caché</div>
+        <div class="trust-row-item"><i class="fa-solid fa-rotate-left"></i> Annulation gratuite 72h</div>
+        <div class="trust-row-item"><i class="fa-solid fa-handshake"></i> Paiement direct chez Mohamed</div>
+        <div class="trust-row-item"><i class="fa-solid fa-bolt"></i> Réponse sous 24h garantie</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo-box"><div class="footer-logo-icon"><i class="fa-solid fa-gem"></i></div><div class="footer-logo-name">La <span>Perle</span> des Sables ✦</div></div>
+        <p class="footer-tagline">Appartements familiaux à Ksar Merzouga Est, au cœur des dunes de l'Erg Chebbi. Thérapie par le sable, aventure désert et authenticité berbère — Chez Mohamed.</p>
+        <div class="footer-socials">
+          <a href="#" class="footer-social-btn" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" class="footer-social-btn" title="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" class="footer-social-btn" title="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          <a href="https://wa.me/212648785417" target="_blank" class="footer-social-btn" title="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div>
+        <div class="f-col-title">Navigation</div>
+        <ul class="f-links">
+          <li><a href="#about"><i class="fa-solid fa-circle"></i> La Résidence</a></li>
+          <li><a href="#therapie"><i class="fa-solid fa-circle"></i> Thérapie au sable</a></li>
+          <li><a href="#appartements"><i class="fa-solid fa-circle"></i> Appartements</a></li>
+          <li><a href="#packs"><i class="fa-solid fa-circle"></i> Nos packs</a></li>
+          <li><a href="#activites"><i class="fa-solid fa-circle"></i> Activités</a></li>
+          <li><a href="#galerie"><i class="fa-solid fa-circle"></i> Galerie</a></li>
+          <li><a href="#reservation"><i class="fa-solid fa-circle"></i> Réserver</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="f-col-title">Informations</div>
+        <ul class="f-links">
+          <li><a href="#faq"><i class="fa-solid fa-circle"></i> FAQ</a></li>
+          <li><a href="#"><i class="fa-solid fa-circle"></i> Mentions légales</a></li>
+          <li><a href="#"><i class="fa-solid fa-circle"></i> Confidentialité</a></li>
+          <li><a href="#"><i class="fa-solid fa-circle"></i> Conditions générales</a></li>
+          <li><a href="#"><i class="fa-solid fa-circle"></i> Politique d'annulation</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="f-col-title">Contact — Mohamed</div>
+        <div class="f-contact-item"><i class="fa-solid fa-location-dot"></i><span>Ksar Merzouga Est<br>Merzouga, Maroc — 52202</span></div>
+        <div class="f-contact-item"><i class="fa-brands fa-whatsapp"></i><span><a href="https://wa.me/212648785417" target="_blank">+212 648 78 54 17</a><br>00 32 4 85 91 01 56</span></div>
+        <div class="f-contact-item"><i class="fa-solid fa-envelope"></i><span><a href="mailto:perledessables17@gmail.com">perledessables17@gmail.com</a></span></div>
+        <div class="f-contact-item"><i class="fa-solid fa-clock"></i><span>7j/7 · 8h — 21h · FR · AR · EN</span></div>
+      </div>
+    </div>
+    <div class="footer-closing">
+      <p class="footer-closing-quote">« La Perle des Sables vous attend.<br>Mohamed et toute l'équipe vous réservent une expérience que vous n'avez encore <span>jamais vécue.</span> »</p>
+      <div class="footer-bottom">
+        <p class="copyright">© 2025 La Perle des Sables — Ksar Merzouga Est, Maroc. Tous droits réservés.</p>
+        <div class="footer-legal"><a href="#">Mentions légales</a><a href="#">Confidentialité</a><a href="#">CGV</a></div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- WHATSAPP FLOTTANT -->
+<div class="wa-float">
+  <div class="wa-bubble"><i class="fa-brands fa-whatsapp" style="color:#25D366;font-size:1.2rem"></i> Besoin d'info ? Écrivez à Mohamed !</div>
+  <a href="https://wa.me/212648785417?text=Bonjour%20Mohamed%2C%20je%20souhaite%20r%C3%A9server%20%C3%A0%20La%20Perle%20des%20Sables..." target="_blank" class="wa-btn"><i class="fa-brands fa-whatsapp"></i></a>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/glightbox/dist/js/glightbox.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+<script src="https://npmcdn.com/flatpickr/dist/l10n/fr.js"></script>
+<script>
+  /* NAVBAR */
+  const nb=document.getElementById('navbar');
+  window.addEventListener('scroll',()=>nb.classList.toggle('scrolled',scrollY>70),{passive:true});
+
+  /* MOBILE NAV */
+  document.getElementById('navToggle').addEventListener('click',()=>{document.getElementById('mobileNav').classList.add('open');document.body.style.overflow='hidden'});
+  document.getElementById('mobileClose').addEventListener('click',()=>{document.getElementById('mobileNav').classList.remove('open');document.body.style.overflow=''});
+  document.querySelectorAll('.mob-lnk').forEach(l=>l.addEventListener('click',()=>{document.getElementById('mobileNav').classList.remove('open');document.body.style.overflow=''}));
+
+  /* HERO */
+  window.addEventListener('load',()=>document.getElementById('hero').classList.add('loaded'));
+  const hBg=document.getElementById('heroBg');
+  window.addEventListener('scroll',()=>{if(hBg)hBg.style.transform=`translateY(${scrollY*.28}px)`},{passive:true});
+
+  /* SAND CANVAS */
+  function initSand(id,n){
+    const c=document.getElementById(id);if(!c)return;
+    const ctx=c.getContext('2d');
+    const rz=()=>{c.width=c.offsetWidth;c.height=c.offsetHeight};rz();
+    window.addEventListener('resize',rz);
+    const pts=Array.from({length:n},()=>({x:Math.random()*c.width,y:Math.random()*c.height,r:Math.random()*1.8+.4,vx:(Math.random()-.5)*.5,vy:Math.random()*.35+.1,op:Math.random()*.55+.1,col:Math.random()>.5?'#C9A84C':'#E4C46A'}));
+    const draw=()=>{ctx.clearRect(0,0,c.width,c.height);pts.forEach(p=>{ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,Math.PI*2);ctx.fillStyle=p.col;ctx.globalAlpha=p.op;ctx.fill();p.x+=p.vx;p.y+=p.vy;if(p.y>c.height){p.y=-4;p.x=Math.random()*c.width}if(p.x>c.width)p.x=0;if(p.x<0)p.x=c.width});ctx.globalAlpha=1;requestAnimationFrame(draw)};draw();
+  }
+
+  /* STAR CANVAS */
+  function initStars(id){
+    const c=document.getElementById(id);if(!c)return;
+    const ctx=c.getContext('2d');
+    const rz=()=>{c.width=c.offsetWidth;c.height=c.offsetHeight};rz();
+    window.addEventListener('resize',rz);
+    const s=Array.from({length:160},()=>({x:Math.random(),y:Math.random(),r:Math.random()*1.4+.2,ph:Math.random()*Math.PI*2,sp:Math.random()*.008+.003}));
+    let t=0;
+    const draw=()=>{ctx.clearRect(0,0,c.width,c.height);t+=.01;s.forEach(p=>{ctx.beginPath();ctx.arc(p.x*c.width,p.y*c.height,p.r,0,Math.PI*2);ctx.fillStyle=`rgba(255,255,255,${(Math.sin(t*p.sp*80+p.ph)+1)/2*.85})`;ctx.fill()});requestAnimationFrame(draw)};draw();
+  }
+
+  initSand('sandCanvas',90);
+  initStars('starCanvas');
+  initStars('poeticCanvas');
+
+  /* FADE OBSERVER */
+  const obs=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('on');obs.unobserve(x.target)}}),{threshold:.1,rootMargin:'0px 0px -50px 0px'});
+  document.querySelectorAll('.fade-up,.fade-left,.fade-right').forEach(el=>obs.observe(el));
+  setTimeout(()=>document.querySelectorAll('#hero .fade-up').forEach(el=>el.classList.add('on')),250);
+
+  /* SWIPER */
+  new Swiper('.appart-swiper',{slidesPerView:1,spaceBetween:24,loop:true,pagination:{el:'.appart-swiper .swiper-pagination',clickable:true},navigation:{prevEl:'.appart-swiper .swiper-button-prev',nextEl:'.appart-swiper .swiper-button-next'},breakpoints:{640:{slidesPerView:2},1024:{slidesPerView:3}}});
+  new Swiper('.temo-swiper',{slidesPerView:1,spaceBetween:24,loop:true,autoplay:{delay:5500,pauseOnMouseEnter:true},pagination:{el:'.temo-swiper .swiper-pagination',clickable:true},navigation:{prevEl:'.temo-swiper .swiper-button-prev',nextEl:'.temo-swiper .swiper-button-next'},breakpoints:{768:{slidesPerView:2},1100:{slidesPerView:3}}});
+
+  /* GLIGHTBOX */
+  GLightbox({selector:'.glightbox',touchNavigation:true,loop:true});
+
+  /* FLATPICKR */
+  flatpickr('#arrDate',{locale:'fr',minDate:'today',dateFormat:'d/m/Y'});
+  flatpickr('#depDate',{locale:'fr',minDate:'today',dateFormat:'d/m/Y'});
+  flatpickr('#dateRange',{locale:'fr',minDate:'today',mode:'range',dateFormat:'d/m/Y'});
+
+  /* ACCORDION */
+  document.querySelectorAll('.acc-trigger').forEach(b=>{b.addEventListener('click',()=>{const i=b.closest('.acc-item'),was=i.classList.contains('open');document.querySelectorAll('.acc-item').forEach(x=>x.classList.remove('open'));if(!was)i.classList.add('open')})});
+
+  /* GALLERY FILTER */
+  document.querySelectorAll('.gal-fbtn').forEach(b=>{b.addEventListener('click',()=>{document.querySelectorAll('.gal-fbtn').forEach(x=>x.classList.remove('active'));b.classList.add('active');const f=b.dataset.filter;document.querySelectorAll('.gal-item').forEach(i=>{const show=f==='all'||i.dataset.cat===f;i.style.opacity=show?'1':'.15';i.style.pointerEvents=show?'':'none'})})});
+
+  /* PRICE CALC */
+  function calcPrice(){
+    const base=parseInt(document.getElementById('sejourType').value)||0;
+    let acts=0;document.querySelectorAll('.act-check input:checked').forEach(c=>acts+=parseInt(c.dataset.price)||0);
+    const tot=base+acts;
+    document.getElementById('baseAmt').textContent=base>0?base+'€':'—';
+    document.getElementById('actAmt').textContent=acts+'€';
+    document.getElementById('totalAmt').textContent=tot>0?tot+'€':'—';
+    document.getElementById('depositAmt').textContent=tot>0?'≈ '+Math.round(tot*.3)+'€ acompte (30%)':'—';
+  }
+
+  /* WHATSAPP SEND */
+  function sendWA(){
+    const name=document.getElementById('guestName').value||'Non renseigné';
+    const phone=document.getElementById('guestPhone').value||'Non renseigné';
+    const email=document.getElementById('guestEmail').value||'Non renseigné';
+    const dates=document.getElementById('dateRange').value||'Non renseignées';
+    const sel=document.getElementById('sejourType');
+    const sejour=sel.options[sel.selectedIndex]?.text||'Non sélectionné';
+    const msg=document.getElementById('guestMsg').value||'';
+    const total=document.getElementById('totalAmt').textContent;
+    const acts=[];document.querySelectorAll('.act-check input:checked').forEach(c=>acts.push(c.closest('.act-check').querySelector('.act-check-lbl').textContent.trim()));
+    const txt=`Bonjour Mohamed 👋\n\nJe souhaite réserver à La Perle des Sables ✦\n\n👤 Nom : ${name}\n📱 Téléphone : ${phone}\n📧 Email : ${email}\n\n🏨 Séjour : ${sejour}\n📅 Dates : ${dates}\n💶 Total estimé : ${total}\n${acts.length?'🎯 Activités : '+acts.join(', '):''}\n${msg?'💬 Message : '+msg:''}\n\nMerci !`;
+    window.open('https://wa.me/212648785417?text='+encodeURIComponent(txt),'_blank');
+  }
+
+  /* LIVE COUNTER */
+  setInterval(()=>{const el=document.getElementById('liveNum');if(el)el.textContent=Math.floor(Math.random()*5)+2},9000);
+
+  /* SMOOTH SCROLL */
+  document.querySelectorAll('a[href^="#"]').forEach(a=>{a.addEventListener('click',e=>{const t=document.querySelector(a.getAttribute('href'));if(t){e.preventDefault();window.scrollTo({top:t.getBoundingClientRect().top+scrollY-75,behavior:'smooth'})}})});
+</script>
+</body>
+</html>
